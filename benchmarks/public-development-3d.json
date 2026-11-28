@@ -1745,7 +1745,7 @@
   },
   "overlays": [
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "positive|control",
       "order": 1,
       "case": "gen-l48-01-a",
@@ -2254,7 +2254,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 50,
       "case": "gen-l48-01-a",
@@ -2275,7 +2275,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 50,
       "case": "gen-l48-01-a",
@@ -2296,7 +2296,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "shuffled|control",
       "order": 90,
       "case": "gen-l48-01-a",
@@ -2805,7 +2805,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "positive|control",
       "order": 1,
       "case": "gen-l48-01-b",
@@ -3314,7 +3314,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 50,
       "case": "gen-l48-01-b",
@@ -3838,7 +3838,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 50,
       "case": "gen-l48-01-b",
@@ -3859,7 +3859,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "shuffled|control",
       "order": 90,
       "case": "gen-l48-01-b",
@@ -4368,7 +4368,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "specialist|control",
       "order": 0,
       "case": "gen-l48-02-b",
@@ -4894,7 +4894,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-carbon-high|vectors",
       "order": 1,
       "case": "gen-l48-02-b",
@@ -5420,7 +5420,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-neon-high|vectors",
       "order": 2,
       "case": "gen-l48-02-b",
@@ -5946,7 +5946,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "z-ai/glm-5.3-flash|vectors",
       "order": 3,
       "case": "gen-l48-02-b",
@@ -6472,7 +6472,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "deepseek/deepseek-v4.1-flash-1017|vectors",
       "order": 4,
       "case": "gen-l48-02-b",
@@ -6998,7 +6998,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "secondary-structure-rule|control",
       "order": 5,
       "case": "gen-l48-02-b",
@@ -7524,7 +7524,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-carbon-high|length",
       "order": 6,
       "case": "gen-l48-02-b",
@@ -8050,7 +8050,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-neon-high|length",
       "order": 7,
       "case": "gen-l48-02-b",
@@ -8576,7 +8576,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 8,
       "case": "gen-l48-02-b",
@@ -8584,7 +8584,7 @@
       "model": "deepseek/deepseek-v4.1-flash-1017",
       "condition": "length",
       "label": "DeepSeek V4.1 Flash · length only",
-      "badge": "Length-only control (1CRN motif)",
+      "badge": "Length-only control",
       "score": 11.82,
       "margin": 0.6,
       "specialist_delta": -81.74,
@@ -9102,7 +9102,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 9,
       "case": "gen-l48-02-b",
@@ -9110,7 +9110,7 @@
       "model": "z-ai/glm-5.3-flash",
       "condition": "length",
       "label": "GLM 5.3 Flash · length only",
-      "badge": "Length-only control (1CRN motif)",
+      "badge": "Length-only control",
       "score": 9.0,
       "margin": -1.55,
       "specialist_delta": -84.56,
@@ -9628,7 +9628,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "composition-shuffle|control",
       "order": 10,
       "case": "gen-l48-02-b",
@@ -10154,7 +10154,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "specialist|control",
       "order": 0,
       "case": "gen-l48-03-b",
@@ -10680,7 +10680,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-carbon-high|vectors",
       "order": 1,
       "case": "gen-l48-03-b",
@@ -10703,7 +10703,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-neon-high|vectors",
       "order": 2,
       "case": "gen-l48-03-b",
@@ -11229,7 +11229,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "z-ai/glm-5.3-flash|vectors",
       "order": 3,
       "case": "gen-l48-03-b",
@@ -11755,7 +11755,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "deepseek/deepseek-v4.1-flash-1017|vectors",
       "order": 4,
       "case": "gen-l48-03-b",
@@ -12281,7 +12281,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "secondary-structure-rule|control",
       "order": 5,
       "case": "gen-l48-03-b",
@@ -12807,7 +12807,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-carbon-high|length",
       "order": 6,
       "case": "gen-l48-03-b",
@@ -13333,7 +13333,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "gemini-4-neon-high|length",
       "order": 7,
       "case": "gen-l48-03-b",
@@ -13859,7 +13859,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 8,
       "case": "gen-l48-03-b",
@@ -13867,7 +13867,7 @@
       "model": "deepseek/deepseek-v4.1-flash-1017",
       "condition": "length",
       "label": "DeepSeek V4.1 Flash · length only",
-      "badge": "Length-only control (1CRN motif)",
+      "badge": "Length-only control",
       "score": 11.21,
       "margin": -0.6,
       "specialist_delta": -87.81,
@@ -14385,7 +14385,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 9,
       "case": "gen-l48-03-b",
@@ -14393,7 +14393,7 @@
       "model": "z-ai/glm-5.3-flash",
       "condition": "length",
       "label": "GLM 5.3 Flash · length only",
-      "badge": "Length-only control (1CRN motif)",
+      "badge": "Length-only control",
       "score": 10.55,
       "margin": 1.55,
       "specialist_delta": -88.47,
@@ -14911,7 +14911,7 @@
       }
     },
     {
-      "source_study": "2026-11-20-carbon",
+      "source_study": "starter-vectors",
       "key": "composition-shuffle|control",
       "order": 10,
       "case": "gen-l48-03-b",
@@ -15437,7 +15437,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "positive|control",
       "order": 1,
       "case": "gen-l72-04-a",
@@ -16186,7 +16186,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 50,
       "case": "gen-l72-04-a",
@@ -16950,7 +16950,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 50,
       "case": "gen-l72-04-a",
@@ -17714,7 +17714,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "shuffled|control",
       "order": 90,
       "case": "gen-l72-04-a",
@@ -18463,7 +18463,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "positive|control",
       "order": 1,
       "case": "gen-l72-04-b",
@@ -19212,7 +19212,7 @@
       }
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "deepseek/deepseek-v4.1-flash-1017|length",
       "order": 50,
       "case": "gen-l72-04-b",
@@ -19233,7 +19233,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "z-ai/glm-5.3-flash|length",
       "order": 50,
       "case": "gen-l72-04-b",
@@ -19254,7 +19254,7 @@
       "judges": {}
     },
     {
-      "source_study": "2026-11-19-length",
+      "source_study": "starter-geometry",
       "key": "shuffled|control",
       "order": 90,
       "case": "gen-l72-04-b",

@@ -1,4 +1,4 @@
-"""Export an anonymous target and aligned all-atom submissions to PyMOL and ChimeraX."""
+"""Export a sequence-free target and aligned all-atom submissions to PyMOL and ChimeraX."""
 
 from pathlib import Path
 import re

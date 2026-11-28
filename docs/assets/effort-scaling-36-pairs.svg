@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Cross-lab 36-twin-pair reasoning-effort scaling (High to XHigh)" style="max-width:100%;height:auto;display:block;">
+  <defs>
+    <style>
+      .es36-sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .es36-mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <linearGradient id="es36-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafd"/>
+    </linearGradient>
+    <linearGradient id="es36-gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="418" rx="16" fill="url(#es36-bg)" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="20" y="30" class="es36-sans" font-size="18" font-weight="700" fill="#0f172a">Cross-lab 36-twin-pair reasoning-effort scaling (High to XHigh)</text>
+  <text x="20" y="50" class="es36-sans" font-size="12.5" fill="#475569">72 holdout shapes · 36 matched A/B twin pairs · ESMFold2-Fast + Boltz-2 seed-0 consensus</text>
+  <rect x="852" y="13" width="90" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="861" y="19" width="10" height="10" rx="2.5" fill="url(#es36-gem)" transform="rotate(45 866 24)"/>
+  <text x="877" y="28" class="es36-sans" font-size="11" font-weight="700" fill="#334155">Trace2Fold</text>
+  <rect x="18.0" y="62.0" width="454.0" height="330.0" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="34.0" y="85" class="es36-sans" font-size="14" font-weight="700" fill="#0f172a">Gemini 4 Hydrogen (76.8k → 188k tok/shape)</text>
+  <text x="34.0" y="103" class="es36-mono" font-size="10.8" font-weight="600" fill="#15803d">41.15 → 50.49 (+9.34 pts) · 26/36 twin pairs won · p = 3.06e-5</text>
+  <text x="34.0" y="120" class="es36-mono" font-size="10.8" fill="#475569">≤ 2.0 Å fit: 4/72 → 11/72</text>
+  <rect x="338.0" y="110" width="11" height="11" rx="2.5" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <text x="353.0" y="120" class="es36-sans" font-size="11" font-weight="600" fill="#334155">High</text>
+  <rect x="390.0" y="110" width="11" height="11" rx="2.5" fill="#16a34a" stroke="#15803d" stroke-width="0.9"/>
+  <text x="405.0" y="120" class="es36-sans" font-size="11" font-weight="700" fill="#0f172a">XHigh</text>
+  <line x1="32.0" y1="130" x2="458.0" y2="130" stroke="#f1f5f9" stroke-width="1.1"/>
+  <line x1="64.0" y1="342.0" x2="456.0" y2="342.0" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="58.0" y="345.5" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">0</text>
+  <line x1="64.0" y1="278.7" x2="456.0" y2="278.7" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="58.0" y="282.2" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">25</text>
+  <line x1="64.0" y1="215.3" x2="456.0" y2="215.3" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="58.0" y="218.8" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">50</text>
+  <line x1="64.0" y1="152.0" x2="456.0" y2="152.0" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="58.0" y="155.5" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">75</text>
+  <line x1="64.0" y1="152.0" x2="64.0" y2="342.0" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M 74.00 342.00 L 74.00 227.06 Q 74.00 223.06 78.00 223.06 L 93.00 223.06 Q 97.00 223.06 97.00 227.06 L 97.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 100.00 342.00 L 100.00 190.86 Q 100.00 186.86 104.00 186.86 L 119.00 186.86 Q 123.00 186.86 123.00 190.86 L 123.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="85.5" y="236.1" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">47.0</text>
+  <text x="111.5" y="199.9" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">61.2</text>
+  <text x="98.5" y="180.9" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+14.29</text>
+  <text x="98.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">48 aa</text>
+  <path d="M 135.00 342.00 L 135.00 225.99 Q 135.00 221.99 139.00 221.99 L 154.00 221.99 Q 158.00 221.99 158.00 225.99 L 158.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 161.00 342.00 L 161.00 214.07 Q 161.00 210.07 165.00 210.07 L 180.00 210.07 Q 184.00 210.07 184.00 214.07 L 184.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="146.5" y="235.0" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">47.4</text>
+  <text x="172.5" y="223.1" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">52.1</text>
+  <text x="159.5" y="204.1" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+4.71</text>
+  <text x="159.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">80 aa</text>
+  <path d="M 196.00 342.00 L 196.00 253.65 Q 196.00 249.65 200.00 249.65 L 215.00 249.65 Q 219.00 249.65 219.00 253.65 L 219.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 222.00 342.00 L 222.00 229.89 Q 222.00 225.89 226.00 225.89 L 241.00 225.89 Q 245.00 225.89 245.00 229.89 L 245.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="207.5" y="262.7" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">36.5</text>
+  <text x="233.5" y="238.9" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">45.8</text>
+  <text x="220.5" y="219.9" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+9.38</text>
+  <text x="220.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">112 aa</text>
+  <path d="M 257.00 342.00 L 257.00 260.34 Q 257.00 256.34 261.00 256.34 L 276.00 256.34 Q 280.00 256.34 280.00 260.34 L 280.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 283.00 342.00 L 283.00 237.53 Q 283.00 233.53 287.00 233.53 L 302.00 233.53 Q 306.00 233.53 306.00 237.53 L 306.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="268.5" y="269.3" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">33.8</text>
+  <text x="294.5" y="246.5" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">42.8</text>
+  <text x="281.5" y="227.5" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+9.00</text>
+  <text x="281.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">176 aa</text>
+  <line x1="318.0" y1="148.0" x2="318.0" y2="342.0" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 330.00 342.00 L 330.00 239.37 Q 330.00 235.37 334.00 235.37 L 349.00 235.37 Q 353.00 235.37 353.00 239.37 L 353.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 356.00 342.00 L 356.00 215.12 Q 356.00 211.12 360.00 211.12 L 375.00 211.12 Q 379.00 211.12 379.00 215.12 L 379.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="341.5" y="248.4" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">42.1</text>
+  <text x="367.5" y="224.1" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">51.7</text>
+  <text x="354.5" y="205.1" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+9.57</text>
+  <text x="354.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">Orig 24</text>
+  <path d="M 391.00 342.00 L 391.00 242.96 Q 391.00 238.96 395.00 238.96 L 410.00 238.96 Q 414.00 238.96 414.00 242.96 L 414.00 342.00 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <path d="M 417.00 342.00 L 417.00 219.57 Q 417.00 215.57 421.00 215.57 L 436.00 215.57 Q 440.00 215.57 440.00 219.57 L 440.00 342.00 Z" fill="#16a34a" stroke="#15803d" stroke-width="1.0"/>
+  <text x="402.5" y="252.0" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#15803d">40.7</text>
+  <text x="428.5" y="228.6" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">49.9</text>
+  <text x="415.5" y="209.6" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#15803d">+9.23</text>
+  <text x="415.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">Added 48</text>
+  <text x="190.0" y="378.0" text-anchor="middle" class="es36-sans" font-size="10.5" fill="#64748b">By chain length (18 shapes each)</text>
+  <text x="385.0" y="378.0" text-anchor="middle" class="es36-sans" font-size="10.5" fill="#64748b">By shape subset</text>
+  <rect x="488.0" y="62.0" width="454.0" height="330.0" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="504.0" y="85" class="es36-sans" font-size="14" font-weight="700" fill="#0f172a">GPT-6.2 Astra (5.1k → 14.0k tok/shape)</text>
+  <text x="504.0" y="103" class="es36-mono" font-size="10.8" font-weight="600" fill="#0f766e">38.17 → 42.82 (+4.65 pts) · 26/36 twin pairs won · p = 0.0069</text>
+  <text x="504.0" y="120" class="es36-mono" font-size="10.8" fill="#475569">≤ 2.0 Å fit: 3/72 → 6/72</text>
+  <rect x="808.0" y="110" width="11" height="11" rx="2.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="823.0" y="120" class="es36-sans" font-size="11" font-weight="600" fill="#334155">High</text>
+  <rect x="860.0" y="110" width="11" height="11" rx="2.5" fill="#0f766e" stroke="#0f766e" stroke-width="0.9"/>
+  <text x="875.0" y="120" class="es36-sans" font-size="11" font-weight="700" fill="#0f172a">XHigh</text>
+  <line x1="502.0" y1="130" x2="928.0" y2="130" stroke="#f1f5f9" stroke-width="1.1"/>
+  <line x1="534.0" y1="342.0" x2="926.0" y2="342.0" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="528.0" y="345.5" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">0</text>
+  <line x1="534.0" y1="278.7" x2="926.0" y2="278.7" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="528.0" y="282.2" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">25</text>
+  <line x1="534.0" y1="215.3" x2="926.0" y2="215.3" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="528.0" y="218.8" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">50</text>
+  <line x1="534.0" y1="152.0" x2="926.0" y2="152.0" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="528.0" y="155.5" text-anchor="end" class="es36-mono" font-size="10.5" font-weight="600" fill="#475569">75</text>
+  <line x1="534.0" y1="152.0" x2="534.0" y2="342.0" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M 544.00 342.00 L 544.00 233.23 Q 544.00 229.23 548.00 229.23 L 563.00 229.23 Q 567.00 229.23 567.00 233.23 L 567.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 570.00 342.00 L 570.00 221.41 Q 570.00 217.41 574.00 217.41 L 589.00 217.41 Q 593.00 217.41 593.00 221.41 L 593.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="555.5" y="242.2" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">44.5</text>
+  <text x="581.5" y="230.4" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">49.2</text>
+  <text x="568.5" y="211.4" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+4.67</text>
+  <text x="568.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">48 aa</text>
+  <path d="M 605.00 342.00 L 605.00 230.45 Q 605.00 226.45 609.00 226.45 L 624.00 226.45 Q 628.00 226.45 628.00 230.45 L 628.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 631.00 342.00 L 631.00 220.63 Q 631.00 216.63 635.00 216.63 L 650.00 216.63 Q 654.00 216.63 654.00 220.63 L 654.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="616.5" y="239.5" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">45.6</text>
+  <text x="642.5" y="229.6" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">49.5</text>
+  <text x="629.5" y="210.6" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+3.88</text>
+  <text x="629.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">80 aa</text>
+  <path d="M 666.00 342.00 L 666.00 260.96 Q 666.00 256.96 670.00 256.96 L 685.00 256.96 Q 689.00 256.96 689.00 260.96 L 689.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 692.00 342.00 L 692.00 248.04 Q 692.00 244.04 696.00 244.04 L 711.00 244.04 Q 715.00 244.04 715.00 248.04 L 715.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="677.5" y="270.0" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">33.6</text>
+  <text x="703.5" y="257.0" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">38.7</text>
+  <text x="690.5" y="238.0" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+5.10</text>
+  <text x="690.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">112 aa</text>
+  <path d="M 727.00 342.00 L 727.00 272.53 Q 727.00 268.53 731.00 268.53 L 746.00 268.53 Q 750.00 268.53 750.00 272.53 L 750.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 753.00 342.00 L 753.00 259.96 Q 753.00 255.96 757.00 255.96 L 772.00 255.96 Q 776.00 255.96 776.00 259.96 L 776.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="738.5" y="281.5" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">29.0</text>
+  <text x="764.5" y="269.0" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">34.0</text>
+  <text x="751.5" y="250.0" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+4.96</text>
+  <text x="751.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">176 aa</text>
+  <line x1="788.0" y1="148.0" x2="788.0" y2="342.0" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 800.00 342.00 L 800.00 241.71 Q 800.00 237.71 804.00 237.71 L 819.00 237.71 Q 823.00 237.71 823.00 241.71 L 823.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 826.00 342.00 L 826.00 239.31 Q 826.00 235.31 830.00 235.31 L 845.00 235.31 Q 849.00 235.31 849.00 239.31 L 849.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="811.5" y="250.7" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">41.2</text>
+  <text x="837.5" y="248.3" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">42.1</text>
+  <text x="824.5" y="229.3" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+0.95</text>
+  <text x="824.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">Orig 24</text>
+  <path d="M 861.00 342.00 L 861.00 253.09 Q 861.00 249.09 865.00 249.09 L 880.00 249.09 Q 884.00 249.09 884.00 253.09 L 884.00 342.00 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.3"/>
+  <path d="M 887.00 342.00 L 887.00 236.61 Q 887.00 232.61 891.00 232.61 L 906.00 232.61 Q 910.00 232.61 910.00 236.61 L 910.00 342.00 Z" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+  <text x="872.5" y="262.1" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#0f766e">36.7</text>
+  <text x="898.5" y="245.6" text-anchor="middle" class="es36-mono" font-size="8.8" font-weight="700" fill="#ffffff">43.2</text>
+  <text x="885.5" y="226.6" text-anchor="middle" class="es36-mono" font-size="10" font-weight="700" fill="#0f766e">+6.50</text>
+  <text x="885.5" y="360.0" text-anchor="middle" class="es36-mono" font-size="10.2" font-weight="700" fill="#0f172a">Added 48</text>
+  <text x="660.0" y="378.0" text-anchor="middle" class="es36-sans" font-size="10.5" fill="#64748b">By chain length (18 shapes each)</text>
+  <text x="855.0" y="378.0" text-anchor="middle" class="es36-sans" font-size="10.5" fill="#64748b">By shape subset</text>
+  <text x="20" y="408" class="es36-sans" font-size="11" fill="#64748b">Both model families win 26/36 matched A/B twin pairs at XHigh over High. Values above bars report XHigh minus High score gains.</text>
+</svg>

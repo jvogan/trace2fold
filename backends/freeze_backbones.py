@@ -1,4 +1,4 @@
-"""Freeze anonymous N/CA/C/O coordinates from the generated panel's original output files."""
+"""Freeze sequence-free N/CA/C/O coordinates from the generated panel's original output files."""
 
 import argparse
 from hashlib import sha256

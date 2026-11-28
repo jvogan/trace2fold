@@ -20,7 +20,7 @@ Run all other scripts in `backends/` and the archive verifier on `benchmarks/` f
 | `plain_player.py` | Tool-free OpenAI-compatible Chat Completions client for loopback servers | Installed wheel or source checkout | Used by `trace2fold plan` and `run` |
 | `generate_shapes.py` | Generate single-chain backbones with stock `Genie 3` and `RFD4-Proteina` | Source checkout + local GPU or container | Inline module docstring |
 | `generate_curate.py` | Curate and freeze matched sequence-masked twin pairs from generation receipts | Source checkout + `curation` extras | Inline module docstring |
-| `freeze_backbones.py` | Freeze anonymous 4-atom (`N, Cα, C, O`) coordinates from generated backbones | Source checkout | Inline module docstring |
+| `freeze_backbones.py` | Freeze sequence-free 4-atom (`N, Cα, C, O`) coordinates from generated backbones | Source checkout | Inline module docstring |
 | `holdout_similarity.py` | Split qualified `Cα` traces by rigid `US-align` structural similarity | Source checkout + `US-align` | Inline module docstring |
 | `prepare_known.py` | Freeze the 4 experimental calibration targets from local `wwPDB` files | Source checkout | Inline module docstring |
 

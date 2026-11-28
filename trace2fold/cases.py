@@ -1,4 +1,4 @@
-"""Read evaluator records and format anonymous structure prompts."""
+"""Read evaluator records and format coordinate-only structure prompts."""
 
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -168,7 +168,7 @@ def input_condition(condition):
 
 
 def prompt(case, condition="geometry", version=PROMPT_VERSION):
-    """Build one anonymous contestant prompt from the frozen case."""
+    """Build one sequence-free contestant prompt from the frozen case."""
     if version == "v1":
         return prompt_v1(case, condition)
     if version == "v3":
@@ -371,7 +371,7 @@ def prompt_v4(case, condition="geometry", *, version="v4"):
 
 
 def prompt_v1(case, condition="geometry"):
-    """Frozen text of the 2026-11-18 pilot. Audits of runs planned with it need this exact text."""
+    """Frozen text of the v1 pilot. Audits of runs planned with it need this exact text."""
     lines = [
         "Choose amino acids for a compact protein. Return only the complete sequence in uppercase one-letter codes.",
         "Use a colon between chains. Keep each specified residue. Each ? marks one residue you choose.",

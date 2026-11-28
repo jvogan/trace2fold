@@ -120,10 +120,10 @@
 
   <!-- Right-hand direct series labels (generous vertical spacing, >= 24px center-to-center) -->
   <text x="672" y="101" class="ls-sans" font-size="13" font-weight="700" fill="#334155">RFD4-Proteina · <tspan class="ls-mono">91.40</tspan></text>
-  <text x="672" y="116" class="ls-mono" font-size="12" fill="#64748b">22/24 &lt;= 2.0 Å ceiling</text>
+  <text x="672" y="116" class="ls-mono" font-size="12" fill="#64748b">22/24 ≤ 2.0 Å ceiling</text>
 
   <text x="672" y="141" class="ls-sans" font-size="13" font-weight="700" fill="#0369a1">Cα-ProteinMPNN · <tspan class="ls-mono">91.15</tspan></text>
-  <text x="672" y="156" class="ls-mono" font-size="12" fill="#64748b">23/24 &lt;= 2.0 Å ceiling</text>
+  <text x="672" y="156" class="ls-mono" font-size="12" fill="#64748b">23/24 ≤ 2.0 Å ceiling</text>
 
   <text x="672" y="197" class="ls-sans" font-size="13" font-weight="700" fill="#1a73e8">Gemini 4 Neon High · <tspan class="ls-mono">46.44</tspan></text>
 

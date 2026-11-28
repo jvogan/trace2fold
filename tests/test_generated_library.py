@@ -1,4 +1,4 @@
-"""The frozen generated targets preserve coverage, anonymous inputs, and control pairing."""
+"""The frozen generated targets preserve coverage, sequence-free inputs, and control pairing."""
 from collections import Counter, defaultdict
 from hashlib import sha256
 from itertools import combinations

@@ -279,7 +279,7 @@ def align_references(foldseek, database, usalign, root, fixtures, hits, logs):
 def screen(queries, plan_sha256):
     started = monotonic()
     if not queries:
-        raise ValueError("Expected at least one anonymous PDB100 query")
+        raise ValueError("Expected at least one sequence-free PDB100 query")
     archive = Path("/opt/foldseek.tar.gz")
     if hash_file(archive) != FOLDSEEK_ARCHIVE_SHA256:
         raise ValueError("Foldseek archive differs from the frozen tool")

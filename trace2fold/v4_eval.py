@@ -26,7 +26,7 @@ SCHEMA_VERSION = "trace2fold-v4-eval-v1"
 TIGHT_RMSD_THRESHOLD = 2.0
 PRIMARY_PREDICTORS = ("esmfold2", "boltz2")
 
-HOLDOUT_PREFIXES = ("release-", "stage2-", "genie-")
+HOLDOUT_PREFIXES = ("release-", "stage2-", "genie-", "power-")
 HOLDOUT_FORBIDDEN_KEYS = frozenset(
     {"xyz", "target_xyz", "aligned", "backbone", "ca_coords", "ca", "coordinates", "sequence"}
 )
@@ -45,7 +45,6 @@ GENERIC_PRIVACY_PATTERNS = (
     ("macos_volumes_path", re.compile(r"/[V]olumes/")),
     ("windows_users_path", re.compile(r"[C]:\\[U]sers\\", re.IGNORECASE)),
     ("holdout_zip", re.compile(r"[t]argets\.zip", re.IGNORECASE)),
-    ("oauth_mod", re.compile(r"[o]auth_player", re.IGNORECASE)),
     ("secret_key_prefix", re.compile(r"[s]k-[A-Za-z0-9]{20,}")),
 )
 
@@ -54,24 +53,40 @@ TOKEN_RE = re.compile(r"[A-Za-z0-9_-]{3,}")
 # One-way salted SHA-256 digests of forbidden internal tokens.
 FORBIDDEN_TOKEN_HASHES = frozenset(
     {
+        "053d231ddd9d9df785dd86d6e2ead26a17c0dfbafdb2d239d005bc779a609dc1",
+        "0c67703dfd4a27ccde0707cd15d21314a57e20fa6e34376c814bd32f3576c16b",
         "1928a10235fffa725e48760a0aa7043a14ec8e1c7ba032c7bb94694a3405f0a9",
+        "2069d001d25cc30dd236a65c0275aa340d551a8a3043c36f953ec6e7c717f9b3",
+        "22bfea8e168fb01b2357565d4bb6e4e9e6b3e3f5007709090a334e3acd8ff057",
         "391edc47a5fea43ff6334b94805bdc5c135ab3f734597faab513d80dfe983559",
         "417d8efccad2d7b0538c3c4a6d8fa89d4741d5765dc71ff75acab6a7f0b9272c",
+        "5367cdced383f61fe6aae6fcfff42bb8e067be9fc823e7a40be01f933e1a2a81",
         "58d2beefdc41978faaa65bc014fac547a6a577fdf8c426c9c42cc2eb411a0f80",
         "6665e4ba9399e68ad6043b200f0661935ce7276df5a3954808cf83b019afad53",
+        "669de479837b93e19ce05e40522dbc9b92e9a95b2f9f6f28d67974d2612b9d78",
+        "6a6f43b50bfde69795bc39c65df37134091ef679ae5cf5ff98d05f36bbb04d4c",
+        "6b510289ba46cd676ea8044cdb96fad4a0f0ec3e1dc7f9845089914d758a72cc",
+        "75f40870b6020ae7edaccbfd922259b3bb9b57ea3923464d84daa2dcc77feda6",
         "7a72583b29764618c5851e0cac3749503ef2106bd54469d9105d03420041e31d",
         "7f6a9da97e5fddd65e5ac9b27557edac1b099f3bb31c1377161dbe0b02fafd05",
         "8edcae9a458f7f802d024c62efd745994ea2bcfeb0c971216dc49eb97e7717e5",
+        "8ee46ab78379adc94454215910ea8a7050bbb98bd3b82a8e949a629bd1d8aef3",
+        "8effc7f9a1d6171ac09ee7ff34d10fb4ff6bd4434412d91093f80c03de89f188",
+        "8f67e65df05190b6fe72b795559245fd26e5b8a3e2aa20f115865c461cd4e3bb",
+        "98b40362171393478711faf1c0bd826d3a3e7b7adc491cbfcaddaf5c3c5b4739",
         "98c9173757f199aab912037728b35a36b3a9d5856772515a6ccb3e1d19867fab",
         "9effd53ea8364767fa4987decc21e3d8e3246d45722d9de8f1209807c9b60577",
         "ab3c75445b00066fff675356f4df8e35bc7f73ee177dd49a9aa25c23622ed383",
         "b5f50ac56153195e8c88628172989e61061488fc1c81ff3ca66b22daf7ea78d7",
         "b7292ef0341a06781bd9b992513f2abffca5a8b5a20cd4f3d154ed5c2920a886",
         "b843e1fbdf91dc73646e8d95662f2bf4e79f4cfc1341fa4b61f23b1d75571691",
+        "b947e760c67f81c214da617a8cabca75c63b31dec3aca57a2e1d15e1909dd757",
+        "c8760db6ae08f0950b21dfb0988e741d1f5987405506aba19c44a856c51eaa04",
         "c9be5f976814429d2feb18124cc16316b47f367002b4c27456ee922bf8706b76",
         "d1a5d119a3130691bd91b9b4c85cf22294706d83692b32dbfd5918034d513349",
         "e3372daee51914892d7fcfefb244b1f476bb4debde206585c079836b64481553",
         "eb32535a49f25852719eb2f91d081a80a4bf98393845d09d0539acb6ce8c2835",
+        "f4301805fc899129a54f1ab73f331a2c1b4b2e46cdebd94777888d86171d44bc",
     }
 )
 
@@ -967,6 +982,18 @@ def _check_canonical_suite_counts(parsed_by_name, errors):
         errors.append(
             f"public-development-3d.json: expected 6 cases, found {len(pub_cases) if isinstance(pub_cases, (dict, list)) else type(pub_cases).__name__}"
         )
+
+    p72 = parsed_by_name.get("power-72-scores.json")
+    if p72 is not None:
+        p72_targets = p72.get("targets_72")
+        p72_actors = p72.get("actors_13")
+        p72_cells = p72.get("cells_936")
+        if not isinstance(p72_targets, list) or len(p72_targets) != 72:
+            errors.append("power-72-scores.json: expected 72 targets in targets_72")
+        if not isinstance(p72_actors, list) or len(p72_actors) not in (13, 14):
+            errors.append("power-72-scores.json: expected 13 or 14 settings in actors_13")
+        elif not isinstance(p72_cells, list) or len(p72_cells) != len(p72_actors) * 72:
+            errors.append(f"power-72-scores.json: expected {len(p72_actors) * 72} cells in cells_936")
 
 
 def verify_benchmarks(benchmarks_dir, *, require_complete_suite=False):

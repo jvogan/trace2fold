@@ -483,7 +483,7 @@ def screen(queries, qualification_sha):
             )
             lookup = qdb.with_suffix(".lookup")
             if {row.split("\t")[1] for row in lookup.read_text().splitlines()} != set(queries):
-                raise ValueError("Foldseek query IDs do not match the complete anonymous roster")
+                raise ValueError("Foldseek query IDs do not match the complete sequence-free roster")
             parsed = rows_from_prefilter(table.read_text(), lengths)
             if not parsed:
                 raise ValueError("PDB100 search returned no hits for the entire roster")

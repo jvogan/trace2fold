@@ -135,7 +135,7 @@ class BenchmarkTest(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 lock(case, p, "geometry", controls(case)["positive"], {"model": "test"})
 
-    def test_anonymous_fold_queue(self):
+    def test_sequence_only_fold_queue(self):
         case = self.cases["insulin"]
         s = controls(case)["positive"]
         queue = fold_inputs([{"sequence": s, "valid": True}] * 2)["items"]

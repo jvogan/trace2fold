@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-GPU Trace2Fold quickstart: inspect v4.3 prompts, parse a reply, and score Twin Delta."""
+"""Local CPU Trace2Fold quickstart: inspect v4.3 prompts, parse a reply, and score Twin Delta."""
 
 import json
 from pathlib import Path
@@ -73,7 +73,7 @@ def main():
     print(f"  Paired Twin Decoy ({twin.id}):")
     print(f"    Decoy score        : {decoy_metrics['score']:6.2f} / 100 (RMSD {decoy_metrics['rmsd']:.2f} Å)")
     print(f"  Twin Delta (Assigned - Decoy): {twin_delta:+6.2f} pts")
-    print(f"\nCompleted in {(time.perf_counter() - t0) * 1000:.1f} ms (zero GPU required).")
+    print(f"\nCompleted in {(time.perf_counter() - t0) * 1000:.1f} ms (runs locally on CPU).")
 
 
 if __name__ == "__main__":

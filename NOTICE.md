@@ -1,6 +1,6 @@
 # Third-Party Notices & Citation Request
 
-Trace2Fold code, evaluation harness, and bundled public benchmark definitions are released under the MIT License (see `LICENSE`). If you use Trace2Fold, its starter targets, its scoring implementation, or its published benchmark scores in a paper, technical report, or public leaderboard, please cite the project (see `CITATION.cff`).
+Trace2Fold code, evaluation package, and bundled public benchmark definitions are released under the MIT License (see `LICENSE`). If you use Trace2Fold, its starter targets, its scoring implementation, or its published benchmark scores in a paper, technical report, or public leaderboard, please cite the project (see `CITATION.cff`).
 
 ## Optional Third-Party Models & Tools
 

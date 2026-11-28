@@ -25,13 +25,13 @@
   <rect x="706" y="14" width="236" height="24" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
   <text x="824" y="30" text-anchor="middle" class="pa-mono" font-size="12" font-weight="600" fill="#475569">0 tools · 1 turn · 2 predictors</text>
 
-  <!-- Step 01: Anonymous 3D shape -->
+  <!-- Step 01: Generated 3D shape -->
   <g transform="translate(18, 48)">
     <rect width="368" height="134" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
     <rect x="0" y="0" width="368" height="4" rx="2" fill="#1a73e8"/>
     <rect x="12" y="12" width="28" height="21" rx="6" fill="#e8f0fe"/>
     <text x="26" y="27" text-anchor="middle" class="pa-mono" font-size="12" font-weight="700" fill="#1a73e8">01</text>
-    <text x="48" y="28" class="pa-sans" font-size="15" font-weight="700" fill="#0f172a">Anonymous 3D shape</text>
+    <text x="48" y="28" class="pa-sans" font-size="15" font-weight="700" fill="#0f172a">Generated 3D shape</text>
 
     <!-- 3-helix bundle trace graphic -->
     <rect x="12" y="42" width="132" height="80" rx="8" fill="#f8fafd" stroke="#dbeafe" stroke-width="1.2"/>
@@ -53,8 +53,8 @@
     <!-- Text bullets -->
     <text x="156" y="61" class="pa-sans" font-size="13.5" font-weight="700" fill="#0f172a">RFD4-Proteina or Genie 3</text>
     <text x="156" y="83" class="pa-sans" font-size="13.5" fill="#1e293b">3-helix trace (1..N)</text>
-    <text x="156" y="104" class="pa-sans" font-size="13.5" fill="#475569">Strip residue sequence</text>
-    <text x="156" y="121" class="pa-sans" font-size="13.5" fill="#475569">and PDB IDs</text>
+    <text x="156" y="104" class="pa-sans" font-size="13.5" fill="#475569">De novo backbone</text>
+    <text x="156" y="121" class="pa-sans" font-size="13.5" fill="#475569">coordinates only</text>
   </g>
 
   <!-- Arrow 01 -> 02 -->
