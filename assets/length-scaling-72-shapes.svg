@@ -1,142 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-label="72-shape chain-length scaling across 48, 80, 112, and 176 residues" style="max-width:100%;height:auto;display:block;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-label="72-shape chain-length scaling across 48, 80, 112, and 176 residues including GPT-6.3 Astra XHigh" style="max-width:100%;height:auto;display:block;">
   <defs>
     <style>
-      .ls72-sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      .ls72-mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace; }
+      .ls-sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+      .ls-mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
     </style>
-    <linearGradient id="ls72-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafd"/>
-    </linearGradient>
-    <linearGradient id="ls72-gem" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#16a34a"/>
-    </linearGradient>
+    <linearGradient id="ls72-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f8fafd"/></linearGradient>
   </defs>
   <rect x="1" y="1" width="958" height="426" rx="16" fill="url(#ls72-bg)" stroke="#e2e8f0" stroke-width="1.5"/>
-
-  <text x="20" y="30" class="ls72-sans" font-size="18" font-weight="700" fill="#0f172a">72-shape chain-length scaling across 48, 80, 112, and 176 residues</text>
-  <text x="20" y="50" class="ls72-sans" font-size="12.5" fill="#475569">72 holdout shapes · 36 matched A/B twin pairs · ESMFold2-Fast + Boltz-2 seed-0 consensus</text>
-  <rect x="852" y="13" width="90" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
-  <rect x="861" y="19" width="10" height="10" rx="2.5" fill="url(#ls72-gem)" transform="rotate(45 866 24)"/>
-  <text x="877" y="28" class="ls72-sans" font-size="11" font-weight="700" fill="#334155">Trace2Fold</text>
-  <rect x="18" y="62" width="924" height="338" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-  <line x1="30" y1="78" x2="46" y2="78" stroke="#0369a1" stroke-width="2.5"/>
-  <circle cx="38" cy="78" r="3.2" fill="#0369a1" stroke="#ffffff" stroke-width="1"/>
-  <text x="52" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">Specialists (4-atom / Cα)</text>
-  <line x1="222" y1="78" x2="238" y2="78" stroke="#15803d" stroke-width="2.5"/>
-  <circle cx="230" cy="78" r="3.2" fill="#15803d" stroke="#ffffff" stroke-width="1"/>
-  <text x="244" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">Gemini 4 Hydrogen</text>
-  <line x1="378" y1="78" x2="394" y2="78" stroke="#0f766e" stroke-width="2.5"/>
-  <circle cx="386" cy="78" r="3.2" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
-  <text x="400" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">OpenAI GPT-6.2 / 6.1</text>
-  <line x1="556" y1="78" x2="572" y2="78" stroke="#7c3aed" stroke-width="2.5"/>
-  <circle cx="564" cy="78" r="3.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
-  <text x="578" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">DeepSeek V4.1</text>
-  <line x1="686" y1="78" x2="702" y2="78" stroke="#c26d53" stroke-width="2.5"/>
-  <circle cx="694" cy="78" r="3.2" fill="#c26d53" stroke="#ffffff" stroke-width="1"/>
-  <text x="708" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">Claude Sonnet 5.5</text>
-  <line x1="834" y1="78" x2="850" y2="78" stroke="#d97706" stroke-width="2.5" stroke-dasharray="5 3"/>
-  <circle cx="842" cy="78" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
-  <text x="856" y="82" class="ls72-sans" font-size="11.2" font-weight="600" fill="#1e293b">1D Rule</text>
-  <line x1="28" y1="91" x2="932" y2="91" stroke="#f1f5f9" stroke-width="1.1"/>
-  <line x1="116.0" y1="104.0" x2="116.0" y2="350.0" stroke="#f1f5f9" stroke-width="1.2"/>
-  <line x1="116.0" y1="350.0" x2="116.0" y2="355.0" stroke="#64748b" stroke-width="1.3"/>
-  <text x="116.0" y="370.0" text-anchor="middle" class="ls72-mono" font-size="12.5" font-weight="700" fill="#0f172a">48 aa</text>
-  <text x="116.0" y="386.0" text-anchor="middle" class="ls72-mono" font-size="10.5" fill="#64748b">9 twin pairs</text>
-  <line x1="234.0" y1="104.0" x2="234.0" y2="350.0" stroke="#f1f5f9" stroke-width="1.2"/>
-  <line x1="234.0" y1="350.0" x2="234.0" y2="355.0" stroke="#64748b" stroke-width="1.3"/>
-  <text x="234.0" y="370.0" text-anchor="middle" class="ls72-mono" font-size="12.5" font-weight="700" fill="#0f172a">80 aa</text>
-  <text x="234.0" y="386.0" text-anchor="middle" class="ls72-mono" font-size="10.5" fill="#64748b">9 twin pairs</text>
-  <line x1="352.0" y1="104.0" x2="352.0" y2="350.0" stroke="#f1f5f9" stroke-width="1.2"/>
-  <line x1="352.0" y1="350.0" x2="352.0" y2="355.0" stroke="#64748b" stroke-width="1.3"/>
-  <text x="352.0" y="370.0" text-anchor="middle" class="ls72-mono" font-size="12.5" font-weight="700" fill="#0f172a">112 aa</text>
-  <text x="352.0" y="386.0" text-anchor="middle" class="ls72-mono" font-size="10.5" fill="#64748b">9 twin pairs</text>
-  <line x1="590.0" y1="104.0" x2="590.0" y2="350.0" stroke="#f1f5f9" stroke-width="1.2"/>
-  <line x1="590.0" y1="350.0" x2="590.0" y2="355.0" stroke="#64748b" stroke-width="1.3"/>
-  <text x="590.0" y="370.0" text-anchor="middle" class="ls72-mono" font-size="12.5" font-weight="700" fill="#0f172a">176 aa</text>
-  <text x="590.0" y="386.0" text-anchor="middle" class="ls72-mono" font-size="10.5" fill="#64748b">9 twin pairs</text>
-  <line x1="74.0" y1="350.0" x2="612.0" y2="350.0" stroke="#94a3b8" stroke-width="1.4"/>
-  <text x="65.0" y="354.0" text-anchor="end" class="ls72-mono" font-size="11.5" font-weight="600" fill="#475569">0</text>
-  <line x1="74.0" y1="288.5" x2="612.0" y2="288.5" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
-  <text x="65.0" y="292.5" text-anchor="end" class="ls72-mono" font-size="11.5" font-weight="600" fill="#475569">25</text>
-  <line x1="74.0" y1="227.0" x2="612.0" y2="227.0" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
-  <text x="65.0" y="231.0" text-anchor="end" class="ls72-mono" font-size="11.5" font-weight="600" fill="#475569">50</text>
-  <line x1="74.0" y1="165.5" x2="612.0" y2="165.5" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
-  <text x="65.0" y="169.5" text-anchor="end" class="ls72-mono" font-size="11.5" font-weight="600" fill="#475569">75</text>
-  <line x1="74.0" y1="104.0" x2="612.0" y2="104.0" stroke="#e2e8f0" stroke-width="1.1" stroke-dasharray="3 3"/>
-  <text x="65.0" y="108.0" text-anchor="end" class="ls72-mono" font-size="11.5" font-weight="600" fill="#475569">100</text>
-  <line x1="74.0" y1="104.0" x2="74.0" y2="350.0" stroke="#94a3b8" stroke-width="1.3"/>
-  <text x="34" y="227.0" text-anchor="middle" transform="rotate(-90 34 227.0)" class="ls72-sans" font-size="12.5" font-weight="700" fill="#0f172a">Composite Fit (0–100)</text>
-  <polyline points="116.0,123.7 234.0,120.7 352.0,121.3 590.0,122.8" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,122.3 234.0,117.7 352.0,125.9 590.0,124.9" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,199.4 234.0,221.9 352.0,237.3 590.0,244.7" fill="none" stroke="#15803d" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,229.0 234.0,228.3 352.0,254.9 590.0,266.5" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,234.5 234.0,233.5 352.0,260.3 590.0,266.8" fill="none" stroke="#10b981" stroke-width="2.4" stroke-dasharray="5 3" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,230.9 234.0,240.6 352.0,259.0 590.0,275.7" fill="none" stroke="#1e293b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,254.7 234.0,262.5 352.0,283.5 590.0,289.3" fill="none" stroke="#475569" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,300.4 234.0,312.6 352.0,311.9 590.0,320.3" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,279.7 234.0,307.2 352.0,313.7 590.0,321.0" fill="none" stroke="#c26d53" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <polyline points="116.0,295.0 234.0,284.0 352.0,304.8 590.0,326.4" fill="none" stroke="#7c3aed" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="112.0" y="119.7" width="8.0" height="8.0" rx="1.5" fill="#0369a1" stroke="#ffffff" stroke-width="1.4"/>
-  <rect x="230.0" y="116.7" width="8.0" height="8.0" rx="1.5" fill="#0369a1" stroke="#ffffff" stroke-width="1.4"/>
-  <rect x="348.0" y="117.3" width="8.0" height="8.0" rx="1.5" fill="#0369a1" stroke="#ffffff" stroke-width="1.4"/>
-  <rect x="586.0" y="118.8" width="8.0" height="8.0" rx="1.5" fill="#0369a1" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="122.3" r="4.3" fill="#0284c7" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="117.7" r="4.3" fill="#0284c7" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="125.9" r="4.3" fill="#0284c7" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="124.9" r="4.3" fill="#0284c7" stroke="#ffffff" stroke-width="1.4"/>
-  <polygon points="116.0,194.0 121.4,199.4 116.0,204.8 110.6,199.4" fill="#15803d" stroke="#ffffff" stroke-width="1.4"/>
-  <polygon points="234.0,216.5 239.4,221.9 234.0,227.3 228.6,221.9" fill="#15803d" stroke="#ffffff" stroke-width="1.4"/>
-  <polygon points="352.0,231.9 357.4,237.3 352.0,242.7 346.6,237.3" fill="#15803d" stroke="#ffffff" stroke-width="1.4"/>
-  <polygon points="590.0,239.3 595.4,244.7 590.0,250.1 584.6,244.7" fill="#15803d" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="229.0" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="228.3" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="254.9" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="266.5" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="234.5" r="4.3" fill="#10b981" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="233.5" r="4.3" fill="#10b981" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="260.3" r="4.3" fill="#10b981" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="266.8" r="4.3" fill="#10b981" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="230.9" r="4.3" fill="#1e293b" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="240.6" r="4.3" fill="#1e293b" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="259.0" r="4.3" fill="#1e293b" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="275.7" r="4.3" fill="#1e293b" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="254.7" r="4.3" fill="#475569" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="262.5" r="4.3" fill="#475569" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="283.5" r="4.3" fill="#475569" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="289.3" r="4.3" fill="#475569" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="300.4" r="4.3" fill="#d97706" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="312.6" r="4.3" fill="#d97706" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="311.9" r="4.3" fill="#d97706" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="320.3" r="4.3" fill="#d97706" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="279.7" r="4.3" fill="#c26d53" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="307.2" r="4.3" fill="#c26d53" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="313.7" r="4.3" fill="#c26d53" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="321.0" r="4.3" fill="#c26d53" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="116.0" cy="295.0" r="4.3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="234.0" cy="284.0" r="4.3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="352.0" cy="304.8" r="4.3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.4"/>
-  <circle cx="590.0" cy="326.4" r="4.3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.4"/>
-  <polyline points="590.0,122.8 630.0,122.8 642.0,122.8" fill="none" stroke="#0369a1" stroke-width="1.2"/>
-  <text x="646.0" y="126.8" class="ls72-sans" font-size="11.6" font-weight="700" fill="#0369a1">Vanilla ProteinMPNN · <tspan class="ls72-mono">92.63</tspan></text>
-  <polyline points="590.0,124.9 630.0,142.8 642.0,142.8" fill="none" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <text x="646.0" y="146.8" class="ls72-sans" font-size="11.6" font-weight="700" fill="#0284c7">Cα-ProteinMPNN · <tspan class="ls72-mono">92.39</tspan></text>
-  <polyline points="590.0,244.7 630.0,206.0 642.0,206.0" fill="none" stroke="#15803d" stroke-width="1.2"/>
-  <text x="646.0" y="210.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#15803d">Gemini 4 Hydrogen XHigh · <tspan class="ls72-mono">50.49</tspan></text>
-  <polyline points="590.0,266.5 630.0,226.0 642.0,226.0" fill="none" stroke="#0f766e" stroke-width="1.2"/>
-  <text x="646.0" y="230.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#0f766e">GPT-6.2 Astra XHigh · <tspan class="ls72-mono">42.82</tspan></text>
-  <polyline points="590.0,266.8 630.0,246.0 642.0,246.0" fill="none" stroke="#10b981" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <text x="646.0" y="250.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#10b981">Gemini 4 Hydrogen High · <tspan class="ls72-mono">41.15</tspan></text>
-  <polyline points="590.0,275.7 630.0,266.0 642.0,266.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="646.0" y="270.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#1e293b">GPT-6.2 Sol XHigh · <tspan class="ls72-mono">40.02</tspan></text>
-  <polyline points="590.0,289.3 630.0,286.0 642.0,286.0" fill="none" stroke="#475569" stroke-width="1.2"/>
-  <text x="646.0" y="290.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#475569">GPT-6.1 Terra XHigh · <tspan class="ls72-mono">31.51</tspan></text>
-  <polyline points="590.0,320.3 630.0,306.0 642.0,306.0" fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <text x="646.0" y="310.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#d97706">1D H/E/C Rule · <tspan class="ls72-mono">15.73</tspan></text>
-  <polyline points="590.0,321.0 630.0,326.0 642.0,326.0" fill="none" stroke="#c26d53" stroke-width="1.2"/>
-  <text x="646.0" y="330.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#c26d53">Claude Sonnet 5.5 XHigh · <tspan class="ls72-mono">18.13</tspan></text>
-  <polyline points="590.0,326.4 630.0,346.0 642.0,346.0" fill="none" stroke="#7c3aed" stroke-width="1.2"/>
-  <text x="646.0" y="350.0" class="ls72-sans" font-size="11.6" font-weight="700" fill="#7c3aed">DeepSeek V4.1 Flash Max · <tspan class="ls72-mono">19.29</tspan></text>
-  <text x="20" y="415" class="ls72-sans" font-size="11" fill="#64748b">18 shapes (9 twin pairs) at each chain length. Right-hand values report 72-shape overall means.</text>
+  <text x="20" y="32" class="ls-sans" font-size="18" font-weight="700" fill="#0f172a">72-shape chain-length scaling across 48, 80, 112, and 176 residues</text>
+  <text x="20" y="53" class="ls-sans" font-size="12.5" fill="#475569">Mean Composite Fit (0–100) · 18 holdout shapes (9 matched twin pairs) per chain length · Right labels show 72-shape mean</text>
+  <rect x="18" y="64" width="924" height="350" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="422" y="98.0" width="96" height="260.0" fill="#f5f3ff" fill-opacity="0.52"/>
+  <line x1="422" y1="98.0" x2="422" y2="358.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="236" y="86" text-anchor="middle" class="ls-mono" font-size="12" font-weight="600" fill="#64748b">48–112 aa · 54 shapes (18 each)</text>
+  <rect x="404" y="70" width="136" height="22" rx="11" fill="#f3e8ff" stroke="#c4b5fd" stroke-width="1.1"/>
+  <text x="472" y="85" text-anchor="middle" class="ls-mono" font-size="12" font-weight="700" fill="#6d28d9">176 aa · 18 shapes</text>
+  <line x1="72" y1="98.0" x2="72" y2="358.0" stroke="#94a3b8" stroke-width="1.3"/>
+  <text x="32" y="228.0" text-anchor="middle" transform="rotate(-90 32 228.0)" class="ls-sans" font-size="13" font-weight="700" fill="#0f172a">Composite Fit (0–100)</text>
+  <line x1="112.0" y1="98.0" x2="112.0" y2="358.0" stroke="#f1f5f9" stroke-width="1.2"/>
+  <text x="112.0" y="378.0" text-anchor="middle" class="ls-mono" font-size="13" font-weight="700" fill="#0f172a">48 aa</text>
+  <text x="112.0" y="394.0" text-anchor="middle" class="ls-mono" font-size="12" fill="#475569">1,128 pairs</text>
+  <line x1="236.0" y1="98.0" x2="236.0" y2="358.0" stroke="#f1f5f9" stroke-width="1.2"/>
+  <text x="236.0" y="378.0" text-anchor="middle" class="ls-mono" font-size="13" font-weight="700" fill="#0f172a">80 aa</text>
+  <text x="236.0" y="394.0" text-anchor="middle" class="ls-mono" font-size="12" fill="#475569">3,160 pairs</text>
+  <line x1="360.0" y1="98.0" x2="360.0" y2="358.0" stroke="#f1f5f9" stroke-width="1.2"/>
+  <text x="360.0" y="378.0" text-anchor="middle" class="ls-mono" font-size="13" font-weight="700" fill="#0f172a">112 aa</text>
+  <text x="360.0" y="394.0" text-anchor="middle" class="ls-mono" font-size="12" fill="#475569">6,216 pairs</text>
+  <line x1="486.0" y1="98.0" x2="486.0" y2="358.0" stroke="#f1f5f9" stroke-width="1.2"/>
+  <text x="486.0" y="378.0" text-anchor="middle" class="ls-mono" font-size="13" font-weight="700" fill="#6d28d9">176 aa</text>
+  <text x="486.0" y="394.0" text-anchor="middle" class="ls-mono" font-size="12" fill="#6d28d9">15,400 pairs</text>
+  <line x1="72" y1="358.0" x2="518" y2="358.0" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="64" y="362.0" text-anchor="end" class="ls-mono" font-size="12" font-weight="600" fill="#475569">0</text>
+  <line x1="72" y1="293.0" x2="518" y2="293.0" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="64" y="297.0" text-anchor="end" class="ls-mono" font-size="12" font-weight="600" fill="#475569">25</text>
+  <line x1="72" y1="228.0" x2="518" y2="228.0" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="64" y="232.0" text-anchor="end" class="ls-mono" font-size="12" font-weight="600" fill="#475569">50</text>
+  <line x1="72" y1="163.0" x2="518" y2="163.0" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="64" y="167.0" text-anchor="end" class="ls-mono" font-size="12" font-weight="600" fill="#475569">75</text>
+  <line x1="72" y1="98.0" x2="518" y2="98.0" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="64" y="102.0" text-anchor="end" class="ls-mono" font-size="12" font-weight="600" fill="#475569">100</text>
+  <polyline points="112.0,118.8 236.0,115.7 360.0,116.2 486.0,117.9" fill="none" stroke="#0369a1" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="118.8" r="4.0" fill="#0369a1" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="115.7" r="4.0" fill="#0369a1" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="116.2" r="4.0" fill="#0369a1" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="117.9" r="4.0" fill="#0369a1" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,117.3 236.0,112.5 360.0,121.2 486.0,120.1" fill="none" stroke="#0284c7" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="117.3" r="4.0" fill="#0284c7" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="112.5" r="4.0" fill="#0284c7" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="121.2" r="4.0" fill="#0284c7" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="120.1" r="4.0" fill="#0284c7" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,125.3 236.0,109.4 360.0,113.1 486.0,136.2" fill="none" stroke="#0891b2" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="125.3" r="4.0" fill="#0891b2" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="109.4" r="4.0" fill="#0891b2" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="113.1" r="4.0" fill="#0891b2" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="136.2" r="4.0" fill="#0891b2" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,194.9 236.0,208.0 360.0,219.3 486.0,239.6" fill="none" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="194.9" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="208.0" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="219.3" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="239.6" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,198.8 236.0,222.6 360.0,238.8 486.0,246.7" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="198.8" r="4.0" fill="#15803d" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="222.6" r="4.0" fill="#15803d" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="238.8" r="4.0" fill="#15803d" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="246.7" r="4.0" fill="#15803d" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,230.1 236.0,229.3 360.0,257.5 486.0,269.7" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="230.1" r="4.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="229.3" r="4.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="257.5" r="4.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="269.7" r="4.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,235.9 236.0,234.8 360.0,263.2 486.0,270.1" fill="none" stroke="#047857" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="235.9" r="4.0" fill="#047857" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="234.8" r="4.0" fill="#047857" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="263.2" r="4.0" fill="#047857" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="270.1" r="4.0" fill="#047857" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,232.1 236.0,242.4 360.0,261.8 486.0,279.5" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="232.1" r="4.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="242.4" r="4.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="261.8" r="4.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="279.5" r="4.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,242.3 236.0,239.4 360.0,270.7 486.0,282.6" fill="none" stroke="#475569" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="242.3" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="239.4" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="270.7" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="282.6" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,257.3 236.0,265.5 360.0,287.7 486.0,293.8" fill="none" stroke="#4f46e5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="257.3" r="4.0" fill="#4f46e5" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="265.5" r="4.0" fill="#4f46e5" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="287.7" r="4.0" fill="#4f46e5" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="293.8" r="4.0" fill="#4f46e5" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,299.8 236.0,288.3 360.0,310.2 486.0,333.1" fill="none" stroke="#475569" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="299.8" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="288.3" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="310.2" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="333.1" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,283.7 236.0,312.8 360.0,319.6 486.0,327.4" fill="none" stroke="#78716c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="283.7" r="4.0" fill="#78716c" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="312.8" r="4.0" fill="#78716c" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="319.6" r="4.0" fill="#78716c" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="327.4" r="4.0" fill="#78716c" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="112.0,305.5 236.0,318.5 360.0,317.7 486.0,326.7" fill="none" stroke="#475569" stroke-width="2.1" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="112.0" cy="305.5" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="236.0" cy="318.5" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="360.0" cy="317.7" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="486.0" cy="326.7" r="4.0" fill="#475569" stroke="#ffffff" stroke-width="1.3"/>
+  <polyline points="486.0,117.9 512.0,117.9 538.0,102.7" fill="none" stroke="#0369a1" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="106.7" class="ls-sans" font-size="12.2" font-weight="700" fill="#0369a1">Vanilla ProteinMPNN · <tspan class="ls-mono">92.63</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(68/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,120.1 512.0,120.1 538.0,124.7" fill="none" stroke="#0284c7" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="128.7" class="ls-sans" font-size="12.2" font-weight="700" fill="#0284c7">Cα-ProteinMPNN · <tspan class="ls-mono">92.39</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(70/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,136.2 512.0,136.2 538.0,146.7" fill="none" stroke="#0891b2" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="150.7" class="ls-sans" font-size="12.2" font-weight="700" fill="#0891b2">RFD4-Proteina · <tspan class="ls-mono">91.16</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(65/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,239.6 512.0,239.6 538.0,187.9" fill="none" stroke="#1d4ed8" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="191.9" class="ls-sans" font-size="13" font-weight="700" fill="#1d4ed8">GPT-6.3 Astra XHigh · <tspan class="ls-mono">54.83</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(13/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,246.7 512.0,246.7 538.0,209.9" fill="none" stroke="#15803d" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="213.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#15803d">Gemini 4 Hydrogen XHigh · <tspan class="ls-mono">50.49</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(11/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,269.7 512.0,269.7 538.0,231.9" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="235.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#2563eb">GPT-6.2 Astra XHigh · <tspan class="ls-mono">42.82</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(6/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,270.1 512.0,270.1 538.0,253.9" fill="none" stroke="#047857" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="257.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#047857">Gemini 4 Hydrogen High · <tspan class="ls-mono">41.15</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(4/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,279.5 512.0,279.5 538.0,275.9" fill="none" stroke="#0f766e" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="279.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#0f766e">GPT-6.2 Sol XHigh · <tspan class="ls-mono">40.02</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(3/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,282.6 512.0,282.6 538.0,297.9" fill="none" stroke="#475569" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="301.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#475569">GPT-6.2 Astra High · <tspan class="ls-mono">38.17</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(3/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,293.8 512.0,293.8 538.0,319.9" fill="none" stroke="#4f46e5" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="323.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#4f46e5">GPT-6.1 Terra XHigh · <tspan class="ls-mono">31.51</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(2/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,333.1 512.0,333.1 538.0,385.9" fill="none" stroke="#475569" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="389.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#475569">DeepSeek V4.1 Flash Max · <tspan class="ls-mono">19.29</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(0/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,327.4 512.0,327.4 538.0,363.9" fill="none" stroke="#78716c" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="367.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#78716c">Claude Sonnet 5.5 XHigh · <tspan class="ls-mono">18.13</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(1/72 ≤ 2Å)</tspan></text>
+  <polyline points="486.0,326.7 512.0,326.7 538.0,341.9" fill="none" stroke="#475569" stroke-width="1.1" stroke-opacity="0.58"/>
+  <text x="544.0" y="345.9" class="ls-sans" font-size="12.2" font-weight="700" fill="#475569">1D H/E/C Rule · <tspan class="ls-mono">15.73</tspan> <tspan font-size="12" font-weight="500" fill="#475569">(0/72 ≤ 2Å)</tspan></text>
 </svg>

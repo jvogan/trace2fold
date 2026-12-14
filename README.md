@@ -6,17 +6,17 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776ab.svg)](pyproject.toml)
 [![Interactive Benchmark](https://img.shields.io/badge/Interactive-3D%20Explorer-0d9488.svg)](https://jvogan.github.io/trace2fold/)
 [![Primary Panel: 36 Twin Pairs (72 Shapes)](https://img.shields.io/badge/Primary%20Panel-36%20Twin%20Pairs%20(72%20Shapes)-7c3aed.svg)](#benchmark-data-and-rankings)
-[![Earlier Survey: 14 Settings (24 Shapes)](https://img.shields.io/badge/Earlier%20Survey-14%20Settings%20(24%20Shapes)-0f766e.svg)](#companion-24-shape-14-llm-survey-5-seed-variance-and-simplefold-3b)
+[![Earlier Survey: 16 LLMs (24 Shapes)](https://img.shields.io/badge/24--Shape%20Comparison-16%20LLMs%20(24%20Shapes)-0f766e.svg)](#companion-24-shape-survey-5-seed-variance-and-simplefold-3b)
 
 **Inverse folding** designs an amino-acid sequence whose folded 3D protein structure matches a target backbone. **Trace2Fold** gives each language model the 3D alpha-carbon (`Cα`) coordinates and outward side-chain directions of a generated *de novo* backbone—with zero tools and one sequence reply per try—and grades how closely `ESMFold2-Fast` and `Boltz-2` fold that sequence onto the target shape.
 
-**Primary 72-Shape Benchmark (`36` Twin Pairs, `72` Shapes, `9` LLM Settings + `5` Baselines):** We evaluate `9` zero-tool language-model settings and `5` Baselines on `72` withheld `RFD4-Proteina` backbones (`Original 24` plus `Added 48`; `18` each at `48`, `80`, `112`, and `176 aa`) at `seed 0`. A formatting slip is a reply with no valid sequence of the exact target length (wrong residue count, non-amino-acid characters, or spaces breaking the sequence). Each shape allowed up to `3` tries total instead of scoring a first-try slip `0.00`: `8` of `9` LLM settings graded `72/72`, and `GLM 5.3 Flash Max` graded `68/72` (`22.51 ± 2.78*` under `[0, 100]` missing-shape bounds).
+**Primary 72-Shape Benchmark (`36` Twin Pairs, `72` Shapes, `10` LLMs + `5` Baselines):** We evaluate `10` zero-tool language-model runs and `5` Baselines on `72` withheld `RFD4-Proteina` backbones (`Original 24` plus `Added 48`; `18` each at `48`, `80`, `112`, and `176 aa`) at `seed 0`. A formatting slip is a reply with no valid sequence of the exact target length (wrong residue count, non-amino-acid characters, or spaces breaking the sequence). Each shape allowed up to `3` tries total instead of scoring a first-try slip `0.00`: `9` of `10` LLM runs graded `72/72`, and `GLM 5.3 Flash Max` graded `68/72` (`22.51 ± 2.78*` under `[0, 100]` missing-shape bounds). `GPT-6.3 Astra XHigh` was also evaluated on `90` additional `48–112 aa` holdout shapes (`162` total).
 
-**Earlier 24-Shape Survey (`12` Twin Pairs, `24` Shapes, `14` LLM Settings + `5` Baselines):** This single-try survey on `Original 24` evaluates `14` model settings across five model labs (adding `Gemini 4 Carbon High`, `Gemini 4 Neon High`, `Claude Fable 5.2 High`, `Claude Opus 5.5 High`, `GPT-6.2 Sol High`, and `Claude Sonnet 5.5 High`; `GPT-6.2 Astra XHigh` is in the 72-shape benchmark only). It also covers `5`-seed folding variance, `10,000`-draw weight sensitivity, `Vectors` versus `Pure-Cα` prompts, `Genie 3` transfer, and `Apple SimpleFold 3B` concordance; formatting slips scored `0.00`.
+**24-Shape Comparison (`12` Twin Pairs, `24` Shapes, `16` LLMs + `5` Baselines):** The single-try survey on `Original 24` covers `14` model runs across five labs (`Gemini 4 Carbon High`, `Gemini 4 Neon High`, `Claude Fable 5.2 High`, `Claude Opus 5.5 High`, `GPT-6.2 Sol High`, and `Claude Sonnet 5.5 High`), joined by `GPT-6.3 Astra XHigh` (`59.19`) and `GPT-6.2 Astra XHigh` (`42.12`) on the identical `24` shapes (`16` total). The original 14-model survey also covers `5`-seed folding variance, `10,000`-draw weight sensitivity, `Vectors` versus `Pure-Cα` prompts, `Genie 3` transfer, and `Apple SimpleFold 3B` concordance; formatting slips scored `0.00`.
 
 Two primary single-sequence predictors (`ESMFold2-Fast` and `Boltz-2`) verify fold geometry without sequence alignments or structural templates, and `Apple SimpleFold 3B` checks rank stability on the 24-shape survey.
 
-**Quick links:** [Interactive Benchmark and 3D Explorer (GitHub Pages)](https://jvogan.github.io/trace2fold/) · [Headline Summary](#headline-results-at-a-glance) · [Quickstart](#run-trace2fold-yourself) · [How Trace2Fold Works](#how-trace2fold-works) · [Prompts and Extraction](#exact-benchmark-prompts-and-answer-extraction) · [Scoring Formula](#scoring-formula-and-why-the-spacefill-v4-weights-are-fair) · [Primary 72-Shape Rankings](#benchmark-data-and-rankings) · [24-Shape Survey](#companion-24-shape-14-llm-survey-5-seed-variance-and-simplefold-3b) · [Findings and Boundaries](#what-these-scores-tell-us-about-frontier-models) · [Tools and Cite](#benchmark-tools-and-academic-citations)
+**Quick links:** [Interactive Benchmark and 3D Explorer (GitHub Pages)](https://jvogan.github.io/trace2fold/) · [Headline Summary](#headline-results-at-a-glance) · [Quickstart](#run-trace2fold-yourself) · [How Trace2Fold Works](#how-trace2fold-works) · [Prompts and Extraction](#exact-benchmark-prompts-and-answer-extraction) · [Scoring Formula](#scoring-formula-and-why-the-spacefill-v4-weights-are-fair) · [Primary 72-Shape Rankings](#benchmark-data-and-rankings) · [24-Shape Survey](#companion-24-shape-survey-5-seed-variance-and-simplefold-3b) · [Findings and Boundaries](#what-these-scores-tell-us-about-frontier-models) · [Tools and Cite](#benchmark-tools-and-academic-citations)
 
 > **Interactive Explorer and Local CPU Demo**
 > Open the [Interactive Benchmark and 3D Explorer](https://jvogan.github.io/trace2fold/) to switch between the 72-shape and 24-shape benchmarks, inspect per-shape scores and generated token averages, and rotate 38 predicted 3D folds on 6 bundled public starter shapes. To test prompt generation, parsing, and matched-twin scoring locally on CPU, run `uv run python examples/quickstart_demo.py`.
@@ -25,13 +25,14 @@ Two primary single-sequence predictors (`ESMFold2-Fast` and `Boltz-2`) verify fo
 
 ![72-Shape Leaderboard](assets/power-72-intelligence-columns.svg)
 
-Across the `9` evaluated zero-tool LLM settings (`8` graded on all `72` shapes; `GLM 5.3 Flash Max` graded on `68/72`), `Gemini 4 Hydrogen XHigh` leads at `50.49` of `100`, specialist baselines score `91.16–92.63`, and `Composition Shuffle` scores `8.47`. Seed-0 **Composite Fit** (`0` to `100`, averaging `ESMFold2-Fast` and `Boltz-2`) is reported beside **Twin Δ** (`Fit(Assigned A) − Fit(Decoy Twin B)`), **`<= 2.0 Å`** hits (shapes folded within `2.0 Å` Cα RMSD on both predictors), and **Tokens / Shape** (mean generated reasoning + sequence tokens across graded replies in that dataset's run; failed attempts excluded). Allowing up to `3` tries total per shape leaves `4` shapes ungraded for `GLM 5.3 Flash Max`; assigning `0` or `100` to those `4` shapes bounds its 72-shape mean to `19.73–25.28` (`22.51 ± 2.78*`, midpoint ± half-width). Specialist baselines select the highest internal log-likelihood of `4` draws for `Vanilla ProteinMPNN` and `Cα-ProteinMPNN`, and use the co-generated sequence for `RFD4-Proteina`.
+Across the `10` evaluated zero-tool LLM runs (`9` graded on all `72` shapes; `GLM 5.3 Flash Max` graded on `68/72`), `GPT-6.3 Astra XHigh` leads at `54.83` of `100` (`13/72 <= 2.0 Å`, `23.1k` Tokens / Shape), followed by `Gemini 4 Hydrogen XHigh` at `50.49` (`11/72 <= 2.0 Å`, `188k` Tokens / Shape), specialist baselines at `91.16–92.63`, and `Composition Shuffle` at `8.47`. Seed-0 **Composite Fit** (`0` to `100`, averaging `ESMFold2-Fast` and `Boltz-2`) is reported beside **Twin Δ** (`Fit(Assigned A) − Fit(Decoy Twin B)`), **`<= 2.0 Å`** hits (shapes folded within `2.0 Å` Cα RMSD on both predictors), and **Tokens / Shape** (mean generated reasoning + sequence tokens across graded replies in that dataset's run; failed attempts excluded). Allowing up to `3` tries total per shape leaves `4` shapes ungraded for `GLM 5.3 Flash Max`; assigning `0` or `100` to those `4` shapes bounds its 72-shape mean to `19.73–25.28` (`22.51 ± 2.78*`, midpoint ± half-width). Specialist baselines select the highest internal log-likelihood of `4` draws for `Vanilla ProteinMPNN` and `Cα-ProteinMPNN`, and use the co-generated sequence for `RFD4-Proteina`.
 
 | Tier | Model or baseline | Family / Type | Graded | All 72 | Original 24 | Added 48 | <= 2.0 Å | Twin Δ | Tokens / Shape |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Specialist ceiling | `Vanilla ProteinMPNN` (4-atom, 4 draws) | Specialist (4-atom) | 72/72 | 92.63 | 91.81 | 93.03 | 68/72 | +72.95 | — |
 | Specialist ceiling | `Cα-ProteinMPNN` (Cα-only, 4 draws) | Specialist (Cα) | 72/72 | 92.39 | 91.57 | 92.81 | 70/72 | +72.62 | — |
 | Specialist ceiling | `RFD4-Proteina` (co-generated sequence) | Specialist (co-gen) | 72/72 | 91.16 | 91.00 | 91.23 | 65/72 | +71.67 | — |
+| Zero-tool LLM | `GPT-6.3 Astra XHigh` | OpenAI | 72/72 | 54.83 | 59.19 | 52.65 | 13/72 | +36.12 | 23.1k |
 | Zero-tool LLM | `Gemini 4 Hydrogen XHigh` | Google Gemini | 72/72 | 50.49 | 51.66 | 49.91 | 11/72 | +31.69 | 188k |
 | Zero-tool LLM | `GPT-6.2 Astra XHigh` | OpenAI | 72/72 | 42.82 | 42.12 | 43.18 | 6/72 | +24.88 | 14.0k |
 | Zero-tool LLM | `Gemini 4 Hydrogen High` | Google Gemini | 72/72 | 41.15 | 42.09 | 40.68 | 4/72 | +23.32 | 76.8k |
@@ -46,9 +47,9 @@ Across the `9` evaluated zero-tool LLM settings (`8` graded on all `72` shapes; 
 
 *\* `GLM 5.3 Flash Max` returned valid sequences on `68/72` shapes (`20.89` observed mean on `68`, `Twin Δ +6.21` and `56.0k` Tokens / Shape across those `68` graded shapes); assigning `0` or `100` to the `4` ungraded shapes bounds its 72-shape mean to `19.73–25.28` (`22.51 ± 2.78`) and its Added-48 mean to `17.80–26.13` (`21.97 ± 4.17`).*
 
-`GPT-6.2 Astra XHigh` places second at `42.82` (`14.0k` Tokens / Shape) and `Gemini 4 Hydrogen High` places third at `41.15` (`76.8k` Tokens / Shape), compared with `50.49` (`188k` Tokens / Shape) for `Gemini 4 Hydrogen XHigh`. On `Original 24`, `Hydrogen XHigh` scores `51.66`—within `0.27` points of `Gemini 4 Carbon High` (`51.89`, `122k` Tokens / Shape) and `Gemini 4 Neon High` (`51.62`, `98.1k` Tokens / Shape) in the [24-shape survey](#companion-24-shape-14-llm-survey-5-seed-variance-and-simplefold-3b) (exact sign-flip `p = 0.925–0.988`). Between the 1-try survey and the 3-try 72-shape run on `Original 24`, `GLM 5.3 Flash Max` rises from `15.47` to `23.59` after `8` formatting slips are replaced, while `GPT-6.1 Terra XHigh` rises from `25.86` to `34.44` (`1` slip accounts for at most `4.17` points, so the rest reflects run-to-run variation); `Hydrogen XHigh` (`51.66`) and `Sonnet 5.5 XHigh` (`21.35`) had zero slips and score the same.
+`GPT-6.3 Astra XHigh` improves by `+12.00` points over `GPT-6.2 Astra XHigh` (`42.82`, `14.0k` Tokens / Shape) and `+14.81` points over `GPT-6.2 Sol XHigh` (`40.02`, `18.0k` Tokens / Shape) on identical `72`-shape targets, and edges ahead of `Gemini 4 Hydrogen XHigh` (`50.49`, `188k` Tokens / Shape; paired `p = 0.068`) while generating roughly `8x` fewer output tokens per shape. On `90` extra `48–112 aa` holdout shapes, `GPT-6.3 Astra XHigh` averages `56.71` (`24/90 <= 2.0 Å`, `37/162` combined), close to its `57.93` average on the `54` length-matched `48–112 aa` shapes from the primary `72`.
 
-See [Benchmark Data and Rankings](#benchmark-data-and-rankings) for full `72`-shape predictor tables, length and fold breakdowns, and `36`-pair effort scaling. See the [24-shape survey](#companion-24-shape-14-llm-survey-5-seed-variance-and-simplefold-3b) for all `14` LLM settings, `5`-seed variance, `Vectors` versus `Pure-Cα` checks, `Genie 3` transfer, and `SimpleFold 3B` concordance.
+See [Benchmark Data and Rankings](#benchmark-data-and-rankings) for full `72`-shape predictor tables, OpenAI GPT-6 progression, length and fold breakdowns, and `36`-pair effort scaling. See the [24-shape survey](#companion-24-shape-survey-5-seed-variance-and-simplefold-3b) for all `16` LLM comparisons, `5`-seed variance, `Vectors` versus `Pure-Cα` checks, `Genie 3` transfer, and `SimpleFold 3B` concordance.
 
 ## Run Trace2Fold Yourself
 
@@ -112,7 +113,7 @@ uv run trace2fold grade-v4 \
 uv run trace2fold verify-benchmarks --benchmarks-dir benchmarks
 ```
 
-`trace2fold grade-v4` requires both `esmfold2/` and `boltz2/` fold directories by default (`--allow-partial-judges` enables exploratory single-predictor runs) and isolates third predictors such as `simplefold/` under `exploratory_predictors`. Running `uv run trace2fold verify-benchmarks --benchmarks-dir benchmarks` checks all 6 shipped JSON archives, twin symmetry, and holdout-leak guards offline.
+`trace2fold grade-v4` requires both `esmfold2/` and `boltz2/` fold directories by default (`--allow-partial-judges` enables exploratory single-predictor runs) and isolates third predictors such as `simplefold/` under `exploratory_predictors`. Running `uv run trace2fold verify-benchmarks --benchmarks-dir benchmarks` checks all 7 shipped JSON archives, twin symmetry, and holdout-leak guards offline.
 
 ## How Trace2Fold Works
 
@@ -132,7 +133,7 @@ Within `Original 24`, the `18` Stage 1 shapes (`48`, `80`, `112 aa`) and the hel
 
 When a model receives target A, we fold its returned sequence independently with `ESMFold2-Fast` and `Boltz-2` in single-sequence, zero-MSA, zero-template mode. We then score the predicted 3D fold against both the assigned target A and its matched twin decoy B, reporting `Twin Δ = Fit(Assigned A) − Fit(Decoy Twin B)`.
 
-A generic 1D rule scores near zero on `Twin Δ` (`+2.28` across `72` shapes; `+1.46` in Stage 1 and `+1.79` in Stage 2). Positive `Twin Δ` (`+31.69` for `Gemini 4 Hydrogen XHigh` and `+24.88` for `GPT-6.2 Astra XHigh` across `72` shapes; `+37.01` for `Gemini 4 Carbon High` in Stage 1 and `+35.71` for `Gemini 4 Neon High` in Stage 2) shows preference for the assigned 3D target over its matched 1D twin.
+A generic 1D rule scores near zero on `Twin Δ` (`+2.28` across `72` shapes; `+1.46` in Stage 1 and `+1.79` in Stage 2). Positive `Twin Δ` (`+36.12` for `GPT-6.3 Astra XHigh`, `+31.69` for `Gemini 4 Hydrogen XHigh`, and `+24.88` for `GPT-6.2 Astra XHigh` across `72` shapes; `+37.01` for `Gemini 4 Carbon High` in Stage 1 and `+35.71` for `Gemini 4 Neon High` in Stage 2) shows preference for the assigned 3D target over its matched 1D twin.
 
 ![Five Empirical Tests](assets/five-test-architecture.svg)
 
@@ -271,14 +272,15 @@ Measured by `w_k · Cov(X_k, S) / Var(S)` across the 14 LLM settings on all 24 s
 
 All numbers in the following tables come directly from the canonical public archives in `benchmarks/` (`ESMFold2-Fast` and `Boltz-2` consensus, single-sequence, zero-MSA, zero-template). Holdout coordinates and sequences stay private to prevent benchmark contamination; the 20 public `gen-*` development shapes and 4 experimental calibration targets ship in `data/`.
 
-### Primary 72-shape rankings, length scaling, and effort scaling (36 twin pairs)
+### Primary 72-shape rankings, OpenAI GPT-6 progression, and effort scaling (36 twin pairs)
 
-The primary `72`-shape evaluation grades `14` rows (`9` zero-tool LLM settings and `5` Baselines: `3` specialist ceilings, `1D H/E/C Rule`, and `Composition Shuffle`) across `36` matched twin pairs (`1,004` of `1,008` cells graded at `seed 0`, up to `3` tries total per shape). Eight of nine LLM settings have `72/72` valid folds; `GLM 5.3 Flash Max` has `68/72` graded (`22.51 ± 2.78*`, `[19.73, 25.28]` missing-shape bounds, `20.89` observed mean on `68`).
+The primary `72`-shape evaluation grades `15` rows (`10` zero-tool LLMs and `5` Baselines: `3` specialist ceilings, `1D H/E/C Rule`, and `Composition Shuffle`) across `36` matched twin pairs (`1,076` of `1,080` cells graded at `seed 0`, up to `3` tries total per shape). Nine of ten LLM runs have `72/72` valid folds; `GLM 5.3 Flash Max` has `68/72` graded (`22.51 ± 2.78*`, `[19.73, 25.28]` missing-shape bounds, `20.89` observed mean on `68`).
 
-#### Primary 14-cohort predictor summary (72 shapes)
+#### Primary 15-cohort predictor summary (72 shapes)
 
 | Model or baseline | Family / Type | Graded | All 72 mean | Median | Twin Δ | <= 2.0 Å | RMSD (Å) | ESMFold2-Fast | Boltz-2 | Tokens / Shape |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `GPT-6.3 Astra XHigh` | OpenAI | 72/72 | 54.83 | 52.86 | +36.12 | 13/72 | 4.11 | 54.40 | 55.26 | 23.1k |
 | `Gemini 4 Hydrogen XHigh` | Google Gemini | 72/72 | 50.49 | 49.00 | +31.69 | 11/72 | 4.71 | 50.34 | 50.65 | 188k |
 | `GPT-6.2 Astra XHigh` | OpenAI | 72/72 | 42.82 | 44.24 | +24.88 | 6/72 | 6.01 | 41.56 | 44.09 | 14.0k |
 | `Gemini 4 Hydrogen High` | Google Gemini | 72/72 | 41.15 | 40.17 | +23.32 | 4/72 | 6.33 | 39.48 | 42.81 | 76.8k |
@@ -296,14 +298,21 @@ The primary `72`-shape evaluation grades `14` rows (`9` zero-tool LLM settings a
 
 *\* For `GLM 5.3 Flash Max` (`68/72` graded), `All 72 mean` shows `[0, 100]` missing-shape bounds (`19.73–25.28`), while `Median*`, `Twin Δ*`, `RMSD*`, `ESMFold2-Fast*`, and `Boltz-2*` report observed `68`-shape statistics (`20.89` observed consensus mean).*
 
+#### OpenAI GPT-6 progression (72 shared shapes + 90-shape extension check)
+
+![OpenAI GPT-6 Progression on 72 Shapes](assets/openai-progression-72.svg)
+
+Across the `72` shared de novo shapes (`36` twin pairs), `GPT-6.3 Astra XHigh` (`54.83`, `13/72 <= 2.0 Å`) gains `+12.00` points over `GPT-6.2 Astra XHigh` (`42.82`, `6/72`, winning `32/36` twin pairs) and `+14.81` points over `GPT-6.2 Sol XHigh` (`40.02`, `3/72`, winning `31/36` twin pairs), with higher mean scores at every chain length (`48`, `80`, `112`, and `176 aa`). On `90` additional `48–112 aa` holdout shapes (`benchmarks/power-162-astra63-scores.json`), `GPT-6.3 Astra XHigh` averages `56.71` (`24/90 <= 2.0 Å`, `37/162` combined), compared with `57.93` on the `54` length-matched `48–112 aa` shapes from the primary `72`.
+
 #### Four-length and fold-class breakdown across 72 shapes
 
 ![72-Shape Chain-Length Scaling](assets/length-scaling-72-shapes.svg)
 
-The `72` targets split evenly across four chain lengths (`18` shapes each at `48`, `80`, `112`, and `176 aa`) and three fold classes (`24` shapes each in `Helical`, `Beta`, and `Mixed`). `Gemini 4 Hydrogen XHigh` averages `61.24` at `48 aa` (`7/18 <= 2.0 Å`) and `42.82` at `176 aa` (`0/18 <= 2.0 Å`). `GPT-6.2 Astra XHigh` produces the only LLM design within `2.0 Å` on both predictors at `176 aa` (`1/18` at `65.11`; `ESMFold2-Fast` `1.80 Å`, `Boltz-2` `1.92 Å`). Screening all `18` `176-aa` holdout backbones against `324,204` indexed chains in `PDB100` finds `0/18` matches at bidirectional `TM >= 0.85`.
+The `72` targets split evenly across four chain lengths (`18` shapes each at `48`, `80`, `112`, and `176 aa`) and three fold classes (`24` shapes each in `Helical`, `Beta`, and `Mixed`). `GPT-6.3 Astra XHigh` averages `62.75` at `48 aa` (`5/18 <= 2.0 Å`) and `45.54` at `176 aa` (`1/18 <= 2.0 Å`: `77.54`; `ESMFold2-Fast` `1.07 Å`, `Boltz-2` `1.25 Å`), while `GPT-6.2 Astra XHigh` also produces one `<= 2.0 Å` consensus design at `176 aa` (`1/18` at `65.11`; `ESMFold2-Fast` `1.80 Å`, `Boltz-2` `1.92 Å`). Screening all `18` `176-aa` holdout backbones against `324,204` indexed chains in `PDB100` finds `0/18` matches at bidirectional `TM >= 0.85`.
 
 | Model or baseline | 48 aa (18) | 80 aa (18) | 112 aa (18) | 176 aa (18) | Helical (24) | Beta (24) | Mixed (24) | All 72 (72) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `GPT-6.3 Astra XHigh` | 62.75 | 57.69 | 53.35 | 45.54 | 57.00 | 51.22 | 56.27 | 54.83 |
 | `Gemini 4 Hydrogen XHigh` | 61.24 | 52.08 | 45.83 | 42.82 | 48.16 | 45.92 | 57.39 | 50.49 |
 | `GPT-6.2 Astra XHigh` | 49.18 | 49.49 | 38.67 | 33.96 | 38.04 | 40.10 | 50.33 | 42.82 |
 | `Gemini 4 Hydrogen High` | 46.95 | 47.37 | 36.45 | 33.81 | 35.97 | 38.01 | 49.46 | 41.15 |
@@ -319,7 +328,7 @@ The `72` targets split evenly across four chain lengths (`18` shapes each at `48
 | `1D H/E/C Rule` | 20.18 | 15.21 | 15.50 | 12.05 | 12.93 | 14.47 | 19.81 | 15.73 |
 | `Composition Shuffle` | 10.15 | 8.76 | 8.17 | 6.82 | 9.44 | 7.99 | 8.00 | 8.47 |
 
-On `Added 48`, the nine LLM rank order matches `Original 24`: eight of nine LLM settings score `1.41` to `4.82` points lower on `Added 48` than on `Original 24` (`Gemini 4 Hydrogen XHigh` `51.66` versus `49.91`), while `GPT-6.2 Astra XHigh` gains `1.06` points (`42.12` to `43.18`) and specialist baselines differ by `+0.23` to `+1.24` points.
+On `Added 48`, the ten-LLM rank order matches `Original 24`: `GPT-6.3 Astra XHigh` leads both cohorts (`59.19` on `Original 24`, `52.65` on `Added 48`), followed by `Gemini 4 Hydrogen XHigh` (`51.66` versus `49.91`) and `GPT-6.2 Astra XHigh` (`42.12` versus `43.18`).
 
 #### Cross-lab 36-twin-pair reasoning-effort scaling (`High` versus `XHigh`)
 
@@ -344,9 +353,9 @@ Raising reasoning effort from `High` to `XHigh` on identical `72`-shape panels i
 | Fold class Beta (24) | 38.01 | 45.92 | +7.91 | 33.65 | 40.10 | +6.45 |
 | Fold class Mixed (24) | 49.46 | 57.39 | +7.94 | 45.59 | 50.33 | +4.74 |
 
-## Companion 24-Shape 14-LLM Survey (5-Seed Variance and SimpleFold 3B)
+## Companion 24-Shape Survey (5-Seed Variance and SimpleFold 3B)
 
-The earlier `24`-shape survey (`12` twin pairs: `18` Stage 1 shapes at `48–112 aa` plus `6` Stage 2 shapes at `176 aa`) evaluates `14` LLM settings across five model labs. It adds `5`-seed repeatability (`seeds 0–4`), `Vectors` versus `Pure-Cα` checks, `Genie 3` transfer, and `Apple SimpleFold 3B` concordance from `benchmarks/` (`stage-one-scores.json`, `stage-two-scores.json`, `length-scaling-24-shapes.json`, `variations-and-simplefold.json`). Each model received one try per shape and formatting slips scored `0.00` (`GLM 5.3 Flash Max`: `8/24` zeroes; `Astra High`, `Terra XHigh`, `Hydrogen High`, `Sol High`, `DeepSeek V4.1 Flash Max`, and `Sonnet 5.5 High`: `1/24` each).
+The `24`-shape comparison (`12` twin pairs: `18` Stage 1 shapes at `48–112 aa` plus `6` Stage 2 shapes at `176 aa`) compares `16` LLM runs side by side on `Original 24`: the `14` models from the original single-try survey plus `GPT-6.3 Astra XHigh` (`59.19`) and `GPT-6.2 Astra XHigh` (`42.12`) from the primary 72-shape archive. The original 14-model archives (`stage-one-scores.json`, `stage-two-scores.json`, `length-scaling-24-shapes.json`, `variations-and-simplefold.json`) also include `5`-seed repeatability (`seeds 0–4`), `Vectors` versus `Pure-Cα` checks, `Genie 3` transfer, and `Apple SimpleFold 3B` concordance. Each model received one try per shape on the survey and formatting slips scored `0.00` (`GLM 5.3 Flash Max`: `8/24` zeroes; `Astra High`, `Terra XHigh`, `Hydrogen High`, `Sol High`, `DeepSeek V4.1 Flash Max`, and `Sonnet 5.5 High`: `1/24` each).
 
 ### Stage 1 rankings (18 matched shapes across 48, 80, and 112 residues)
 
@@ -414,16 +423,18 @@ Stage 2 tests 3 `RFD4-Proteina` twin pairs (`6` shapes: helical Pair 01 at `>= 7
 
 ![Length Scaling](assets/length-scaling-24-shapes.svg)
 
-Combining Stage 1 (18 shapes) and Stage 2 (6 shapes) gives 24 matched holdout shapes (`Original 24`) with 6 shapes at each of four chain lengths (`48`, `80`, `112`, and `176` residues). `Tokens / Shape` reports mean generated reasoning + sequence tokens across graded replies in this single-try 24-shape run (failed replies excluded; separate from the 3-try 72-shape run).
+Combining Stage 1 (18 shapes) and Stage 2 (6 shapes) gives 24 matched holdout shapes (`Original 24`) with 6 shapes at each of four chain lengths (`48`, `80`, `112`, and `176` residues). The original 14 settings reflect the single-try 24-shape survey (`Tokens / Shape` averaged over graded replies; failed replies excluded), while `GPT-6.3 Astra XHigh` and `GPT-6.2 Astra XHigh` reflect their matching `Original 24` shapes from the primary 72-shape run (`24/24` valid).
 
 ![Specialist Modalities](assets/specialist-vs-llm-modalities.svg)
 
 | Model or baseline | Type | 48 aa (6) | 80 aa (6) | 112 aa (6) | 176 aa (6) | 24-shape mean | Tokens / Shape |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra XHigh | Evaluated model | 72.12 | 59.08 | 54.28 | 51.27 | 59.19 | 22.8k |
 | Gemini 4 Carbon High | Evaluated model | 62.57 | 57.20 | 51.17 | 36.61 | 51.89 | 122k |
 | Gemini 4 Hydrogen XHigh | Evaluated model | 61.45 | 49.23 | 51.60 | 44.38 | 51.66 | 183k |
 | Gemini 4 Neon High | Evaluated model | 52.49 | 57.69 | 49.87 | 46.44 | 51.62 | 98.1k |
 | GPT-6.2 Sol XHigh | Evaluated model | 56.33 | 54.40 | 31.91 | 25.91 | 42.14 | 13.3k |
+| GPT-6.2 Astra XHigh | Evaluated model | 50.24 | 47.33 | 34.88 | 36.01 | 42.12 | 12.6k |
 | Gemini 4 Hydrogen High | Evaluated model | 45.58 | 43.99 | 41.28 | 28.23 | 39.77 | 69.8k |
 | GPT-6.2 Astra High | Evaluated model | 39.70 | 55.72 | 33.56 | 28.29 | 39.32 | 1.4k |
 | GPT-6.2 Sol High | Evaluated model | 31.10 | 50.24 | 30.89 | 23.86 | 34.02 | 7.4k |
@@ -553,11 +564,11 @@ We screened holdout backbones against the `PDB100` snapshot (`324,204` indexed c
 
 ![Helical Wheel Phasing](assets/helical-wheel-phasing.svg)
 
-Across `72` shapes (`36` twin pairs), leading models average seed-0 `Twin Δ` of `+31.69` (`Gemini 4 Hydrogen XHigh`) and `+24.88` (`GPT-6.2 Astra XHigh`), whereas the `1D H/E/C rule` averages `+2.28` (`+1.46` in Stage 1 and `+1.79` in Stage 2). On Helix 3 of public shape `gen-l48-02-b`, `Carbon High` places hydrophobic residues (`Leu`, `Ile`, `Val`, `Phe`) on inward `(dx, dy, dz)` vectors and charged residues (`Glu`, `Lys`, `Asp`) on solvent-facing vectors.
+Across `72` shapes (`36` twin pairs), leading models average seed-0 `Twin Δ` of `+36.12` (`GPT-6.3 Astra XHigh`), `+31.69` (`Gemini 4 Hydrogen XHigh`), and `+24.88` (`GPT-6.2 Astra XHigh`), whereas the `1D H/E/C rule` averages `+2.28` (`+1.46` in Stage 1 and `+1.79` in Stage 2). On Helix 3 of public shape `gen-l48-02-b`, `Carbon High` places hydrophobic residues (`Leu`, `Ile`, `Val`, `Phe`) on inward `(dx, dy, dz)` vectors and charged residues (`Glu`, `Lys`, `Asp`) on solvent-facing vectors.
 
 ### 2. Chain-length scaling from 48 to 176 residues
 
-`72`-shape scores drop from `49.18–61.24` at `48 aa` to `33.96–42.82` at `176 aa` for the top two models, with only `GPT-6.2 Astra XHigh` producing a `<= 2.0 Å` consensus fold at `176 aa` (`1/18` at `65.11`, alongside `0/78` in Stage 2 of the `24`-shape survey). At `176` residues (`15,400` residue pairs), long-range contact recall (`|i − j| >= 48`) drops `28` to `30` percentage points under `ESMFold2-Fast` (`23.6` to `25.2` percentage points under `Boltz-2`) relative to short-range recall.
+`72`-shape scores drop from `61.24–62.75` at `48 aa` to `42.82–45.54` at `176 aa` for the top two models, with `GPT-6.3 Astra XHigh` (`1/18` at `77.54`) and `GPT-6.2 Astra XHigh` (`1/18` at `65.11`) producing the only `<= 2.0 Å` consensus LLM folds at `176 aa`. At `176` residues (`15,400` residue pairs), long-range contact recall (`|i − j| >= 48`) drops `28` to `30` percentage points under `ESMFold2-Fast` (`23.6` to `25.2` percentage points under `Boltz-2`) relative to short-range recall.
 
 ### 3. Model-specific use of orientation vectors (`Vectors` versus `Pure-Cα`)
 
@@ -567,13 +578,13 @@ Adding `(dx, dy, dz)` side-chain vectors helps some model families and hurts oth
 
 ![Beta-Meander Failure Mode](assets/beta-meander-failure-mode.svg)
 
-On `72` shapes, both `Gemini 4 Hydrogen` and `GPT-6.2 Astra` generated more Tokens / Shape (counting graded replies only) and earned higher mean Composite Fit at `XHigh` than at `High`: `Hydrogen` scaled from `76.8k` to `188k` Tokens / Shape (`41.15` to `50.49`, `+9.34` points, `26/36` pairs won) and `Astra` scaled from `5.1k` to `14.0k` Tokens / Shape (`38.17` to `42.82`, `+4.65` points, `26/36` pairs won; on the small 4-shape Mixed ladder, `Astra High` scored `39.93` vs. `Astra XHigh` `37.53` and `Astra Max` `42.74`). Across model families, token count alone does not predict score: `Astra XHigh` (`14.0k` Tokens / Shape, `42.82`) and `Sol XHigh` (`18.0k`, `40.02`) outscore `DeepSeek V4.1 Flash Max` (`64.9k`, `19.29`) and `GLM 5.3 Flash Max` (`56.0k`, `22.51 ± 2.78*`). On `release-l48-01-b`, `GPT-6.2 Sol XHigh` generates `8,907` reasoning tokens versus `3,945` at `High`, raising seed-0 Composite Fit from `4.20` on a misfolded helix to `71.18` on a five-strand beta-sheet.
+On `72` shapes, both `Gemini 4 Hydrogen` and `GPT-6.2 Astra` generated more Tokens / Shape (counting graded replies only) and earned higher mean Composite Fit at `XHigh` than at `High`: `Hydrogen` scaled from `76.8k` to `188k` Tokens / Shape (`41.15` to `50.49`, `+9.34` points, `26/36` pairs won) and `GPT-6.2 Astra` scaled from `5.1k` to `14.0k` Tokens / Shape (`38.17` to `42.82`, `+4.65` points, `26/36` pairs won; on the small 4-shape Mixed ladder, `Astra High` scored `39.93` vs. `Astra XHigh` `37.53` and `Astra Max` `42.74`). Across model families, token count alone does not predict score: `GPT-6.3 Astra XHigh` leads at `54.83` using `23.1k` Tokens / Shape (roughly `8x` fewer than `Gemini 4 Hydrogen XHigh` at `188k`), and `GPT-6.2 Astra XHigh` (`14.0k`, `42.82`) and `Sol XHigh` (`18.0k`, `40.02`) outscore `DeepSeek V4.1 Flash Max` (`64.9k`, `19.29`) and `GLM 5.3 Flash Max` (`56.0k`, `22.51 ± 2.78*`). On `release-l48-01-b`, `GPT-6.2 Sol XHigh` generates `8,907` reasoning tokens versus `3,945` at `High`, raising seed-0 Composite Fit from `4.20` on a misfolded helix to `71.18` on a five-strand beta-sheet.
 
 ### 5. Scope and benchmark boundaries
 
-- **Synthetic single-chain targets:** `RFD4-Proteina` generated all `72` primary holdout shapes (`Original 24` plus `Added 48`), and `Genie 3` generated `4` additional backbones for the generator check. None is a natural multi-domain, cofactor-bound, or multi-chain complex.
+- **Synthetic single-chain targets:** `RFD4-Proteina` generated all `72` primary holdout shapes (`Original 24` plus `Added 48`) plus `90` extra `48–112 aa` check shapes for `GPT-6.3 Astra XHigh`, and `Genie 3` generated `4` additional backbones for the generator check. None is a natural multi-domain, cofactor-bound, or multi-chain complex.
 - **Computational refolding:** `ESMFold2-Fast`, `Boltz-2`, and `Apple SimpleFold 3B` (`ρ = 0.987` and `0.969` across `14` LLM means) test whether sequence-only predictions match target 3D geometry; they do not measure wet-lab expression, solubility, or folding free energy (`ΔG`).
-- **Attempt limits and missing-shape bounds:** The `72`-shape benchmark allowed up to `3` tries total per shape so scores reflect fold quality rather than first-try format errors (`8` of `9` LLMs graded `72/72`; `GLM 5.3 Flash Max` graded `68/72`, bounded at `22.51 ± 2.78*`). The earlier `24`-shape survey allowed `1` try and scored formatting slips as `0.00`.
+- **Attempt limits and missing-shape bounds:** The `72`-shape benchmark allowed up to `3` tries total per shape so scores reflect fold quality rather than first-try format errors (`9` of `10` LLMs graded `72/72`; `GLM 5.3 Flash Max` graded `68/72`, bounded at `22.51 ± 2.78*`). The earlier `24`-shape survey allowed `1` try and scored formatting slips as `0.00`.
 - **Private holdouts:** Holdout coordinates stay off public repositories to prevent training contamination; test locally on the `20` bundled `gen-*` shapes or request maintainer evaluation via [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Benchmark Tools and Academic Citations
@@ -618,7 +629,7 @@ If you report Trace2Fold benchmark scores, reuse its prompts or `spacefill-v4` g
   author       = {Vogan, Jacob},
   title        = {Trace2Fold: Zero-Tool 3D Inverse Folding Benchmark},
   year         = {2026},
-  version      = {0.5.0},
+  version      = {0.6.0},
   url          = {https://github.com/jvogan/trace2fold},
   license      = {MIT}
 }

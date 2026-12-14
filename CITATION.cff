@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/jvogan/trace2fold"
 url: "https://github.com/jvogan/trace2fold"
 license: MIT
-version: "0.5.0"
-date-released: "2026-11-28"
+version: "0.6.0"
+date-released: "2026-12-13"
 keywords:
   - protein inverse folding
   - 3D spatial reasoning

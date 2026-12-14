@@ -990,10 +990,21 @@ def _check_canonical_suite_counts(parsed_by_name, errors):
         p72_cells = p72.get("cells_936")
         if not isinstance(p72_targets, list) or len(p72_targets) != 72:
             errors.append("power-72-scores.json: expected 72 targets in targets_72")
-        if not isinstance(p72_actors, list) or len(p72_actors) not in (13, 14):
-            errors.append("power-72-scores.json: expected 13 or 14 settings in actors_13")
+        if not isinstance(p72_actors, list) or len(p72_actors) not in (13, 14, 15):
+            errors.append("power-72-scores.json: expected 13, 14, or 15 cohorts in actors_13")
         elif not isinstance(p72_cells, list) or len(p72_cells) != len(p72_actors) * 72:
             errors.append(f"power-72-scores.json: expected {len(p72_actors) * 72} cells in cells_936")
+
+    p162 = parsed_by_name.get("power-162-astra63-scores.json")
+    if p162 is not None:
+        if p162.get("coordinate_free") is not True or p162.get("sequence_free") is not True:
+            errors.append("power-162-astra63-scores.json: must declare coordinate_free=true and sequence_free=true")
+        p162_targets = p162.get("targets")
+        p162_cells = p162.get("cells")
+        if not isinstance(p162_targets, list) or len(p162_targets) != 162:
+            errors.append("power-162-astra63-scores.json: expected 162 targets")
+        if not isinstance(p162_cells, list) or len(p162_cells) != 162:
+            errors.append("power-162-astra63-scores.json: expected 162 cells")
 
 
 def verify_benchmarks(benchmarks_dir, *, require_complete_suite=False):

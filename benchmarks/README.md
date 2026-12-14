@@ -6,7 +6,8 @@ The `benchmarks/` directory stores the canonical, coordinate-free score archives
 
 | File | Scope | Primary contents | Holdout coordinates or sequences |
 | --- | --- | --- | --- |
-| `power-72-scores.json` | Primary `72`-shape benchmark (`36` twin pairs across `48`, `80`, `112`, and `176 aa`) | `14` cohorts (`9` zero-tool LLM settings and `5` reference controls), `1,008` seed-0 cells, `avg_tokens_per_shape`, `effort_scaling_36_pairs`, and `pdb100_novelty_screen` | None (`coordinate_free: true`) |
+| `power-72-scores.json` | Primary `72`-shape benchmark (`36` twin pairs across `48`, `80`, `112`, and `176 aa`) | `15` cohorts (`10` zero-tool LLM settings and `5` reference controls), `1,080` seed-0 cells, `avg_tokens_per_shape`, `effort_scaling_36_pairs`, and `pdb100_novelty_screen` | None (`coordinate_free: true`) |
+| `power-162-astra63-scores.json` | Extended `162`-shape check for `GPT-6.3 Astra XHigh` (`72` primary + `90` additional `48–112 aa` shapes) | `81` twin pairs (`162` targets and `162` seed-0 cells), `summary.generalization_48_112`, per-cell breakdown, and `avg_tokens_per_shape` | None (`coordinate_free: true`) |
 | `stage-one-scores.json` | Earlier 24-shape benchmark, Stage 1 (`18` matched shapes at `48`, `80`, `112 aa`) | `14` evaluated model settings, `5` reference controls, `342` per-target cells, 5-seed arrays, and `3` paired `High`/`XHigh` tables | None (`coordinate_free: true`) |
 | `stage-two-scores.json` | Earlier 24-shape benchmark, Stage 2 (`6` matched shapes at `176 aa`) | `14` evaluated model settings, `5` reference controls, `114` per-target cells, per-pair splits, and `LOPO` ranges | None (`coordinate_free: true`) |
 | `length-scaling-24-shapes.json` | Combined 4-length scaling (`24` matched shapes) | Per-length (`48`, `80`, `112`, `176 aa`) and 24-shape means for `14` models and `5` controls, weight-sensitivity summaries, and `mixed_effort_ladder` | None (`coordinate_free: true`) |
@@ -19,13 +20,20 @@ Every file declares `"schema_version": 1` and uses strict RFC 8259 JSON (`NaN` a
 
 ### `power-72-scores.json`
 
-Top-level keys: `schema_version`, `stage`, `campaign`, `total_shapes`, `twin_pairs`, `lengths`, `shapes_per_length`, `seed`, `attempt_policy`, `scoring_profile`, `weights`, `judges`, `coordinate_free`, `sequence_free`, `targets`, `targets_72`, `actors_13`, `actor_summaries`, `effort_scaling_36_pairs`, `pdb100_novelty_screen`, `cells_936`.
+Top-level keys: `schema_version`, `stage`, `campaign`, `total_shapes`, `twin_pairs`, `lengths`, `shapes_per_length`, `seed`, `attempt_policy`, `scoring_profile`, `weights`, `judges`, `coordinate_free`, `sequence_free`, `targets`, `targets_72`, `actors_13`, `actor_summaries`, `effort_scaling_36_pairs`, `openai_progression_72`, `pdb100_novelty_screen`, `cells_936`.
 
 - `targets_72` (and `targets`): `72` target descriptors (`24` original shapes plus `48` added shapes across `48`, `80`, `112`, and `176 aa`) with `pair`, `twin`, `family`, `cohort`, `prompt_version`, and SHA-256 commitments.
-- `actors_13` and `actor_summaries`: `14` cohorts (`9` zero-tool LLM settings, `3` specialist ceilings, and `2` baselines) broken down by `all72`, `historical24` (original 24), `additions48` (added 48), `by_length`, and `by_family`, plus `avg_tokens_per_shape` (mean generated reasoning + sequence output tokens across graded replies; failed attempts excluded).
-- `cells_936`: `1,008` per-`(actor, target)` seed-`0` cells (`14` cohorts × `72` shapes; format slips re-prompted up to `3` tries) containing `s0`, `score_bounds`, `decoy`, `twin_d`, `tight0`, `tokens` (exact generated output tokens for graded LLM replies; `null` for ungraded or baseline cells), and per-predictor (`esm`, `boltz`) metrics.
+- `actors_13` and `actor_summaries`: `15` cohorts (`10` zero-tool LLM settings, `3` specialist ceilings, and `2` baselines) broken down by `all72`, `historical24` (original 24), `additions48` (added 48), `by_length`, and `by_family`, plus `avg_tokens_per_shape` (mean generated reasoning + sequence output tokens across graded replies; failed attempts excluded).
+- `cells_936`: `1,080` per-`(actor, target)` seed-`0` cells (`15` cohorts × `72` shapes; format slips re-prompted up to `3` tries) containing `s0`, `score_bounds`, `decoy`, `twin_d`, `tight0`, `tokens` (exact generated output tokens for graded LLM replies; `null` for ungraded or baseline cells), and per-predictor (`esm`, `boltz`) metrics.
 - `effort_scaling_36_pairs`: paired `36`-twin-pair and `72`-shape statistics (`High` versus `XHigh`, including `high_avg_tokens_per_shape` and `xhigh_avg_tokens_per_shape`) for `Gemini 4 Hydrogen` and `GPT-6.2 Astra`.
 - `pdb100_novelty_screen`: `Foldseek` and exact `US-align` structural screen counts against `324,204` `PDB100` chains across all `18` `176-aa` holdout targets (`0/18` matches at bidirectional `TM >= 0.85`).
+
+### `power-162-astra63-scores.json`
+
+Top-level keys: `schema_version`, `stage`, `campaign`, `total_shapes`, `twin_pairs`, `lengths`, `shapes_per_length`, `seed`, `attempt_policy`, `scoring_profile`, `weights`, `judges`, `coordinate_free`, `sequence_free`, `actor`, `summary`, `targets`, `cells`.
+
+- `targets` and `cells`: `162` targets (`72` primary + `90` additional `48–112 aa` shapes across `81` twin pairs) and `162` seed-`0` cells for `GPT-6.3 Astra XHigh`.
+- `summary`: pooled and equal-cell-weighted statistics plus `generalization_48_112` comparing the `90` extra `48–112 aa` shapes (`56.71`, `24/90 <= 2.0 Å`) against the `54` length-matched primary shapes (`57.93`, `12/54 <= 2.0 Å`).
 
 ### `stage-one-scores.json`
 
@@ -70,10 +78,10 @@ After installing package dependencies (`uv sync` or `pip install -e .`, which in
 uv run trace2fold verify-benchmarks --benchmarks-dir benchmarks
 ```
 
-The verifier in `trace2fold/v4_eval.py` checks six invariants across all `6` shipped JSON archives (`147` twin-pair checks):
+The verifier in `trace2fold/v4_eval.py` checks six invariants across all `7` shipped JSON archives:
 
 1. Strict JSON parsing rejecting non-standard numeric constants (`NaN`, `Infinity`).
-2. Complete suite coverage (when verifying `benchmarks/` or passing `--strict-suite`): requires the `5` 24-shape and 3D canonical archives (`18` targets and `342` cells in Stage 1, `6` targets and `114` cells in Stage 2, `24` total shapes in scaling, `6` cases in `public-development-3d.json`) and validates `power-72-scores.json` (`72` targets, `14` cohorts, `1,008` cells) whenever present.
+2. Complete suite coverage (when verifying `benchmarks/` or passing `--strict-suite`): requires the `5` 24-shape and 3D canonical archives (`18` targets and `342` cells in Stage 1, `6` targets and `114` cells in Stage 2, `24` total shapes in scaling, `6` cases in `public-development-3d.json`) and validates `power-72-scores.json` (`72` targets, `15` cohorts, `1,080` cells) and `power-162-astra63-scores.json` (`162` targets, `162` cells) whenever present.
 3. Numeric range integrity: scores and `pLDDT` in `[0, 100]`, component fractions and `pTM` in `[0, 1]`, non-negative `RMSD`, non-inverted `[lo, hi]` ranges, and signed delta intervals in `[-100, 100]`.
 4. Twin-pair symmetry: every declared `twin` link is reciprocal, every `pair` contains two distinct members, and paired twins share identical sequence length.
 5. Holdout leak protection: forbids `xyz`, `ca`, `backbone`, `coordinates`, and `>= 40`-residue amino-acid sequence strings outside `public-development-3d.json` across all holdout cohorts (`release-*`, `stage2-*`, `power-*`, and `genie-*`).
@@ -86,7 +94,7 @@ import json
 from pathlib import Path
 
 power72 = json.loads(Path("benchmarks/power-72-scores.json").read_text())
-for actor in power72["actors_13"][:9]:
+for actor in power72["actors_13"][:10]:
     s = power72["actor_summaries"][actor["id"]]["all72"]
     b = s["mean_score_bounds"]
     mean_str = f"{s['mean_score']:5.2f}" if s["mean_score"] is not None else f"{0.5*(b[0]+b[1]):5.2f}±{0.5*(b[1]-b[0]):.2f}"
